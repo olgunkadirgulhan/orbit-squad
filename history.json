@@ -4884,6 +4884,24 @@
       "scene": "space",
       "kurgu": "classic",
       "seed": 319163
+    },
+    {
+      "id": "tC57zuAQ2jw",
+      "date": "2026-11-28 20:54",
+      "kind": "short",
+      "title": "Planets Losing Their Keys: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_losing_their_key",
+      "countries": [
+        "SA",
+        "SU",
+        "UR",
+        "VE"
+      ],
+      "scene": "eclipse",
+      "kurgu": "crown",
+      "seed": 563358,
+      "winner": 0
     }
   ]
 }
