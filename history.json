@@ -5118,6 +5118,24 @@
       "scene": "sunlit",
       "kurgu": "classic",
       "seed": 551616
+    },
+    {
+      "id": "LSW97qcpdHY",
+      "date": "2026-11-30 20:54",
+      "kind": "short",
+      "title": "Planets Playing Board Games: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_playing_board_ga",
+      "countries": [
+        "NE",
+        "EA",
+        "PL",
+        "SA"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 355440,
+      "winner": 0
     }
   ]
 }
