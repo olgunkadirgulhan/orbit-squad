@@ -5136,6 +5136,24 @@
       "kurgu": "crown",
       "seed": 355440,
       "winner": 0
+    },
+    {
+      "id": "V1iUAk3p13Q",
+      "date": "2026-12-01 16:54",
+      "kind": "short",
+      "title": "Planets At A Talent Show: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_at_talent_show",
+      "countries": [
+        "MA",
+        "UR",
+        "IO",
+        "SA"
+      ],
+      "scene": "belt",
+      "kurgu": "crown",
+      "seed": 628702,
+      "winner": 1
     }
   ]
 }
