@@ -5171,6 +5171,23 @@
       "scene": "space",
       "kurgu": "classic",
       "seed": 676041
+    },
+    {
+      "id": "YANp2M1p2l8",
+      "date": "2026-12-01 20:54",
+      "kind": "short",
+      "title": "Planets Losing Their Keys (Real Space Facts!) 🪐",
+      "privacy": "public",
+      "situation": "planets_losing_keys",
+      "countries": [
+        "MO",
+        "MA",
+        "JU",
+        "CE"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 322787
     }
   ]
 }
