@@ -5317,6 +5317,24 @@
         "SU",
         "NE"
       ]
+    },
+    {
+      "id": "IkUj6e1GV70",
+      "date": "2026-12-02 16:55",
+      "kind": "short",
+      "title": "Solar System Facts: At A Game Night (5 Worlds) 🚀",
+      "privacy": "public",
+      "situation": "planets_at_game_night",
+      "countries": [
+        "NE",
+        "SU",
+        "VE",
+        "SA",
+        "JU"
+      ],
+      "scene": "rings",
+      "kurgu": "five",
+      "seed": 674680
     }
   ]
 }
