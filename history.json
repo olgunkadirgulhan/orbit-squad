@@ -5335,6 +5335,24 @@
       "scene": "rings",
       "kurgu": "five",
       "seed": 674680
+    },
+    {
+      "id": "r2GS_vrzoC4",
+      "date": "2026-12-02 18:54",
+      "kind": "short",
+      "title": "Planets At The Laundromat (Coolest Fact?) 🏆 #solarsystem",
+      "privacy": "public",
+      "situation": "planets_at_the_laundroma",
+      "countries": [
+        "ME",
+        "EN",
+        "VE",
+        "NE"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 748556,
+      "winner": 3
     }
   ]
 }
