@@ -5353,6 +5353,23 @@
       "kurgu": "crown",
       "seed": 748556,
       "winner": 3
+    },
+    {
+      "id": "lo8eF22Y-Jo",
+      "date": "2026-12-02 20:54",
+      "kind": "short",
+      "title": "Planets At A Birthday Party 😂 #planets",
+      "privacy": "public",
+      "situation": "planets_at_a_birthday_pa",
+      "countries": [
+        "JU",
+        "SA",
+        "ME",
+        "SU"
+      ],
+      "scene": "sunlit",
+      "kurgu": "classic",
+      "seed": 126
     }
   ]
 }
