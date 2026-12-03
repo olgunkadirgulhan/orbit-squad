@@ -5405,6 +5405,24 @@
       "kurgu": "crown",
       "seed": 361546,
       "winner": 1
+    },
+    {
+      "id": "Eu1H7xD7alU",
+      "date": "2026-12-03 20:54",
+      "kind": "short",
+      "title": "Planets At A Spa Day: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_at_spa_day",
+      "countries": [
+        "NE",
+        "SA",
+        "MA",
+        "UR"
+      ],
+      "scene": "party",
+      "kurgu": "crown",
+      "seed": 200289,
+      "winner": 3
     }
   ]
 }
