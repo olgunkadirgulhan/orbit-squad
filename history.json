@@ -5370,6 +5370,23 @@
       "scene": "sunlit",
       "kurgu": "classic",
       "seed": 126
+    },
+    {
+      "id": "4QZ0kJegpoI",
+      "date": "2026-12-03 16:54",
+      "kind": "short",
+      "title": "Solar System Facts: At Karaoke Night 🚀",
+      "privacy": "public",
+      "situation": "planets_at_karaoke_night",
+      "countries": [
+        "UR",
+        "ME",
+        "JU",
+        "IO"
+      ],
+      "scene": "space",
+      "kurgu": "classic",
+      "seed": 330869
     }
   ]
 }
