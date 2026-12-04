@@ -1390,5 +1390,1043 @@
     "shiver"
    ]
   }
+ },
+ "dentist": {
+  "title": "PLANETS AT THE DENTIST",
+  "scene": "space",
+  "name": "At the Dentist",
+  "lines": {
+   "ME": [
+    "My Caloris Basin is one giant painful cavity!",
+    "shock"
+   ],
+   "VE": [
+    "My sulfuric acid clouds dissolved my enamel instantly!",
+    "cry"
+   ],
+   "EA": [
+    "I keep brushing, but life keeps growing everywhere!",
+    "happy"
+   ],
+   "JU": [
+    "No teeth here, I am purely swirling gas!",
+    "cool"
+   ],
+   "MO": [
+    "Micrometeorites keep chipping away at my surface rocks!",
+    "sleepy"
+   ],
+   "PL": [
+    "Ice volcanoes spit cold slush instead of saliva!",
+    "shiver"
+   ],
+   "SA": [
+    "My rings look clean, ninety-nine percent pure ice!",
+    "happy"
+   ],
+   "PB": [
+    "Mars' gravity is tearing me apart into pieces!",
+    "shock"
+   ]
+  }
+ },
+ "shopping_for_shoes": {
+  "title": "PLANETS SHOPPING FOR SHOES",
+  "scene": "sunlit",
+  "name": "Shopping for Shoes",
+  "lines": {
+   "JU": [
+    "I don't have feet, or even solid ground!",
+    "shock"
+   ],
+   "SA": [
+    "If you drop shoes here, they sink forever!",
+    "calm"
+   ],
+   "ME": [
+    "I need shoes resistant to eight hundred degrees!",
+    "angry"
+   ],
+   "VE": [
+    "Ninety times Earth's pressure crushes every high heel!",
+    "shock"
+   ],
+   "MA": [
+    "Rust dust gets inside every pair of boots!",
+    "cry"
+   ],
+   "EA": [
+    "Seventy percent of my floor is deep water!",
+    "cool"
+   ],
+   "PL": [
+    "Solid nitrogen ice makes every sidewalk super slippery!",
+    "shiver"
+   ],
+   "IO": [
+    "Molten sulfur lava melted my sneakers in seconds!",
+    "angry"
+   ]
+  }
+ },
+ "building_a_snowman": {
+  "title": "PLANETS BUILDING A SNOWMAN",
+  "scene": "ice",
+  "name": "Building a Snowman",
+  "lines": {
+   "MA": [
+    "My polar caps use dry ice carbon dioxide!",
+    "cool"
+   ],
+   "PL": [
+    "Methane and nitrogen snow make the chillest snowman!",
+    "shiver"
+   ],
+   "EN": [
+    "My geysers spray fresh ice powder everywhere!",
+    "happy"
+   ],
+   "VE": [
+    "My surface is molten lead hot, no snow!",
+    "angry"
+   ],
+   "EA": [
+    "My water snow actually melts every single spring!",
+    "calm"
+   ],
+   "TI": [
+    "It rains liquid methane instead of frozen water!",
+    "shock"
+   ],
+   "JU": [
+    "Inside me, metallic hydrogen squeezes tighter than ice!",
+    "cool"
+   ]
+  }
+ },
+ "tech_support": {
+  "title": "PLANETS CALLING TECH SUPPORT",
+  "scene": "nebula",
+  "name": "Calling Tech Support",
+  "lines": {
+   "ME": [
+    "My magnetic dynamo is barely working, please reboot!",
+    "cry"
+   ],
+   "MA": [
+    "I lost my global magnetic field billions ago!",
+    "sleepy"
+   ],
+   "EA": [
+    "My magnetic poles flip every few hundred millennia!",
+    "shock"
+   ],
+   "JU": [
+    "My magnetic field is twenty thousand times Earth's!",
+    "cool"
+   ],
+   "VE": [
+    "I lack an internal dynamo, just induced magnetism!",
+    "calm"
+   ],
+   "GA": [
+    "I am the only moon with a magnetosphere!",
+    "happy"
+   ],
+   "SA": [
+    "My magnetic axis aligns almost perfectly with rotation!",
+    "cool"
+   ]
+  }
+ },
+ "yard_sale": {
+  "title": "PLANETS AT A YARD SALE",
+  "scene": "belt",
+  "name": "At a Yard Sale",
+  "lines": {
+   "SA": [
+    "Selling ring ice chunks, mostly pristine water ice!",
+    "happy"
+   ],
+   "CE": [
+    "Selling salty brine deposits from my inside reservoir!",
+    "cool"
+   ],
+   "IO": [
+    "Fresh volcanic sulfur for sale, still blazing hot!",
+    "angry"
+   ],
+   "MA": [
+    "Anyone want red iron oxide dust? Millions tons!",
+    "calm"
+   ],
+   "ME": [
+    "I shrank slightly, selling my wrinkles and scarps!",
+    "shock"
+   ],
+   "PL": [
+    "Heart-shaped nitrogen ice plains, yours for free!",
+    "love"
+   ],
+   "PB": [
+    "Mars will buy me with gravity collision eventually!",
+    "cry"
+   ]
+  }
+ },
+ "amusement_park": {
+  "title": "PLANETS AT THE AMUSEMENT PARK",
+  "scene": "party",
+  "name": "At the Amusement Park",
+  "lines": {
+   "JU": [
+    "Spin around in ten hours, fastest rollercoaster ride!",
+    "happy"
+   ],
+   "VE": [
+    "One ride rotation takes two hundred forty-three days!",
+    "sleepy"
+   ],
+   "MO": [
+    "Gravity is one-sixth Earth, you float over tracks!",
+    "cool"
+   ],
+   "NE": [
+    "Supersonic winds blow over twelve hundred miles hourly!",
+    "shock"
+   ],
+   "UR": [
+    "Rolling sideways at ninety-eight degrees is wild!",
+    "happy"
+   ],
+   "EA": [
+    "Rollercoasters work great under one standard g gravity!",
+    "calm"
+   ],
+   "SU": [
+    "You need escape velocity to leave my gravity!",
+    "angry"
+   ],
+   "IO": [
+    "Volcanic plumes shoot three hundred miles into space!",
+    "shock"
+   ]
+  }
+ },
+ "renting_apartment": {
+  "title": "PLANETS RENTING AN APARTMENT",
+  "scene": "space",
+  "name": "Renting an Apartment",
+  "lines": {
+   "JU": [
+    "I need space for ninety-five moon roommates!",
+    "shock"
+   ],
+   "ME": [
+    "No atmosphere means zero noise insulation from outside!",
+    "cry"
+   ],
+   "MA": [
+    "Low air pressure makes your blood boil instantly!",
+    "shock"
+   ],
+   "EA": [
+    "Breathable oxygen and running water included with rent!",
+    "happy"
+   ],
+   "PL": [
+    "Very cold studio apartment, minus three hundred eighty!",
+    "shiver"
+   ],
+   "SA": [
+    "My rings make the ultimate luxury circular balcony!",
+    "cool"
+   ]
+  }
+ },
+ "eye_doctor": {
+  "title": "PLANETS AT THE EYE DOCTOR",
+  "scene": "aurora",
+  "name": "At the Eye Doctor",
+  "lines": {
+   "JU": [
+    "My Great Red Spot has spun for centuries!",
+    "cool"
+   ],
+   "NE": [
+    "My Great Dark Spot vanished and reformed elsewhere!",
+    "shock"
+   ],
+   "VE": [
+    "My thick clouds block visible light to ground!",
+    "calm"
+   ],
+   "MA": [
+    "Global dust storms blind my surface for months!",
+    "cry"
+   ],
+   "ME": [
+    "The Sun looks three times bigger from here!",
+    "shock"
+   ],
+   "UR": [
+    "Featureless cyan haze makes eye exams super boring!",
+    "sleepy"
+   ],
+   "PL": [
+    "The Sun looks like a bright star here!",
+    "shiver"
+   ]
+  }
+ },
+ "visiting_museum": {
+  "title": "PLANETS VISITING A MUSEUM",
+  "scene": "space",
+  "name": "Visiting a Museum",
+  "lines": {
+   "EA": [
+    "Erosion and plate tectonics recycle my old crust!",
+    "happy"
+   ],
+   "MA": [
+    "I display the solar system's tallest extinct volcano!",
+    "cool"
+   ],
+   "VE": [
+    "Young volcanic plains paved over my ancient history!",
+    "angry"
+   ],
+   "JU": [
+    "I preserve ancient solar nebula gas since birth!",
+    "calm"
+   ],
+   "CE": [
+    "I am an intact protoplanet from planetary dawn!",
+    "shock"
+   ],
+   "PL": [
+    "Sputnik Planitia is young, smooth ice with no craters!",
+    "shiver"
+   ]
+  }
+ },
+ "ordering_ice_cream": {
+  "title": "PLANETS ORDERING ICE CREAM",
+  "scene": "ice",
+  "name": "Ordering Ice Cream",
+  "lines": {
+   "UR": [
+    "I am an ice giant, bring on scoops!",
+    "cool"
+   ],
+   "EN": [
+    "Saltwater ice geysers create the freshest soft serve!",
+    "happy"
+   ],
+   "TI": [
+    "Hydrocarbon slush is my favorite frozen lake flavor!",
+    "cool"
+   ],
+   "ME": [
+    "Water ice permanently hides in my polar craters!",
+    "calm"
+   ],
+   "JU": [
+    "Freezing cold upper clouds, but scorching hot core!",
+    "angry"
+   ]
+  }
+ },
+ "stuck_in_traffic": {
+  "title": "PLANETS STUCK IN TRAFFIC",
+  "scene": "sunlit",
+  "name": "Stuck in Traffic",
+  "lines": {
+   "ME": [
+    "I orbit at one hundred thousand miles hourly!",
+    "cool"
+   ],
+   "NE": [
+    "My commute takes one hundred sixty-five Earth years!",
+    "cry"
+   ],
+   "EA": [
+    "Orbiting at sixty-seven thousand miles per hour safely!",
+    "calm"
+   ],
+   "JU": [
+    "Get out of my orbit, I clear traffic!",
+    "angry"
+   ],
+   "PL": [
+    "Neptune crosses my path in orbital resonance harmony!",
+    "love"
+   ],
+   "CE": [
+    "Stuck in asteroid belt traffic for four billion years!",
+    "sleepy"
+   ],
+   "VE": [
+    "I retrograde spin backwards against all normal traffic!",
+    "happy"
+   ]
+  }
+ },
+ "garden_center": {
+  "title": "PLANETS AT THE GARDEN CENTER",
+  "scene": "space",
+  "name": "At the Garden Center",
+  "lines": {
+   "EA": [
+    "I have trillions of plants producing breathable oxygen!",
+    "love"
+   ],
+   "MA": [
+    "My soil has toxic perchlorates, bad for potting!",
+    "cry"
+   ],
+   "JU": [
+    "No dirt or sunlight downstairs, just crushing hydrogen!",
+    "angry"
+   ],
+   "TI": [
+    "Rich nitrogen atmosphere, but way too cold outside!",
+    "shiver"
+   ],
+   "MO": [
+    "Regolith is bone dry with zero organic nutrients!",
+    "sleepy"
+   ]
+  }
+ },
+ "planets_at_the_dentist": {
+  "title": "PLANETS AT THE DENTIST",
+  "scene": "ice",
+  "name": "Dentist Visit",
+  "lines": {
+   "ME": [
+    "Zero cavities, but millions of crater pits!",
+    "shock"
+   ],
+   "VE": [
+    "Acid clouds melt enamel in five minutes!",
+    "angry"
+   ],
+   "EA": [
+    "Seventy percent water, remember to floss daily!",
+    "happy"
+   ],
+   "MA": [
+    "Rust dust gets stuck between my rocks!",
+    "cry"
+   ],
+   "JU": [
+    "No teeth, just swirling metallic hydrogen gas!",
+    "cool"
+   ],
+   "SA": [
+    "My rings are pure crushed ice cubes!",
+    "love"
+   ],
+   "IO": [
+    "Four hundred active volcanoes spitting sulfur paste!",
+    "calm"
+   ],
+   "EN": [
+    "I spray water ice into space geysers!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_at_an_amusement_": {
+  "title": "PLANETS AT AN AMUSEMENT PARK",
+  "scene": "space",
+  "name": "Amusement Park",
+  "lines": {
+   "ME": [
+    "Eight hundred degrees roller coaster? Too extreme!",
+    "shiver"
+   ],
+   "EA": [
+    "I spin at one thousand miles per hour!",
+    "happy"
+   ],
+   "JU": [
+    "Great Red Spot spins four hundred miles hourly!",
+    "cool"
+   ],
+   "SA": [
+    "Roller coaster loops? I have seven main rings!",
+    "love"
+   ],
+   "UR": [
+    "Rolling sideways at ninety-eight degrees tilt!",
+    "shock"
+   ],
+   "NE": [
+    "Supersonic winds blow over one thousand miles hourly!",
+    "shock"
+   ]
+  }
+ },
+ "planets_at_a_yard_sale": {
+  "title": "PLANETS AT A YARD SALE",
+  "scene": "belt",
+  "name": "Yard Sale",
+  "lines": {
+   "CE": [
+    "Selling rocks, I make a third of this belt!",
+    "cool"
+   ],
+   "MA": [
+    "Antique canyon, four thousand kilometers long!",
+    "happy"
+   ],
+   "ME": [
+    "Selling iron, seventy percent of my total mass!",
+    "calm"
+   ],
+   "JU": [
+    "Ninety-five moons! Take one for free!",
+    "shock"
+   ],
+   "SA": [
+    "Selling moon ice chunks, ring clearance sale!",
+    "love"
+   ],
+   "PL": [
+    "Selling my heart glacier, made of solid nitrogen!",
+    "cry"
+   ],
+   "TI": [
+    "Selling methane lakes, liquid fuel cheap!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_at_the_post_offi": {
+  "title": "PLANETS AT THE POST OFFICE",
+  "scene": "sunlit",
+  "name": "Post Office",
+  "lines": {
+   "SU": [
+    "Light takes eight minutes just to reach Earth!",
+    "calm"
+   ],
+   "ME": [
+    "Three months for one orbit, fast priority delivery!",
+    "happy"
+   ],
+   "EA": [
+    "Delivery address: third rock, one atmosphere thick!",
+    "cool"
+   ],
+   "JU": [
+    "Radiation belt fries any package you send me!",
+    "angry"
+   ],
+   "NE": [
+    "Four hours for a radio signal from Earth!",
+    "cry"
+   ],
+   "PL": [
+    "New Horizons took over nine years to arrive!",
+    "shiver"
+   ],
+   "ER": [
+    "Nine billion miles away, postage is way overpriced!",
+    "shock"
+   ],
+   "PB": [
+    "Mars pulls me two meters closer every century!",
+    "love"
+   ]
+  }
+ },
+ "planets_receiving_a_vale": {
+  "title": "PLANETS RECEIVING A VALENTINE",
+  "scene": "space",
+  "name": "Valentine's Day",
+  "lines": {
+   "VE": [
+    "Named for love, but four hundred sixty degrees hot!",
+    "angry"
+   ],
+   "MA": [
+    "A heart-shaped dune field in my sand!",
+    "love"
+   ],
+   "JU": [
+    "Jupiter loves you with ninety-five captured moons!",
+    "happy"
+   ],
+   "PL": [
+    "I have a giant nitrogen ice heart glacier!",
+    "love"
+   ],
+   "MO": [
+    "Tidally locked, I only show you one face!",
+    "calm"
+   ],
+   "UR": [
+    "Coldest atmosphere at minus two hundred twenty degrees!",
+    "shiver"
+   ],
+   "EA": [
+    "The only planet sending Valentine cards right now!",
+    "cool"
+   ]
+  }
+ },
+ "planets_at_a_pet_store": {
+  "title": "PLANETS AT A PET STORE",
+  "scene": "belt",
+  "name": "Pet Store",
+  "lines": {
+   "JU": [
+    "I leash ninety-five moons with giant gravity!",
+    "cool"
+   ],
+   "MA": [
+    "My pet rover Curiosity has six rolling wheels!",
+    "happy"
+   ],
+   "SA": [
+    "Titan is bigger than the planet Mercury!",
+    "love"
+   ],
+   "PB": [
+    "Potato-shaped moon, practically a cosmic pet hamster!",
+    "cry"
+   ],
+   "EA": [
+    "Eight million animal species live right on me!",
+    "happy"
+   ],
+   "MO": [
+    "No pets here, zero air to breathe!",
+    "calm"
+   ],
+   "CE": [
+    "I am queen of millions of asteroid critters!",
+    "cool"
+   ],
+   "IO": [
+    "Volcanic plumes shoot three hundred kilometers high!",
+    "shock"
+   ]
+  }
+ },
+ "planets_running_a_marath": {
+  "title": "PLANETS RUNNING A MARATHON",
+  "scene": "space",
+  "name": "Marathon Race",
+  "lines": {
+   "ME": [
+    "Forty-seven kilometers a second, I win the sprint!",
+    "cool"
+   ],
+   "VE": [
+    "One lap around Sun takes two hundred twenty days!",
+    "cry"
+   ],
+   "EA": [
+    "Twenty-nine kilometers per second, smooth running pace!",
+    "happy"
+   ],
+   "MA": [
+    "My year is twice Earth's, long-distance runner!",
+    "sleepy"
+   ],
+   "JU": [
+    "Ten hour rotation, fastest spin in the pack!",
+    "cool"
+   ],
+   "NE": [
+    "One hundred sixty-five years for one single lap!",
+    "cry"
+   ],
+   "PL": [
+    "Two hundred forty-eight years, I am still walking!",
+    "sleepy"
+   ],
+   "ER": [
+    "Five hundred fifty-seven years to finish this race!",
+    "shock"
+   ]
+  }
+ },
+ "planets_trying_to_sleep_": {
+  "title": "PLANETS TRYING TO SLEEP OVER",
+  "scene": "eclipse",
+  "name": "Sleepover",
+  "lines": {
+   "SU": [
+    "I never sleep, fusion burns night and day!",
+    "happy"
+   ],
+   "ME": [
+    "Night lasts eighty-eight Earth days, very dark nap!",
+    "sleepy"
+   ],
+   "VE": [
+    "Night temperature stays four hundred sixty degrees hot!",
+    "angry"
+   ],
+   "JU": [
+    "Only five hours of darkness before sunrise!",
+    "shock"
+   ],
+   "UR": [
+    "Forty-two years of polar night, ultimate snooze!",
+    "sleepy"
+   ],
+   "MO": [
+    "Two weeks of pitch dark night, nap time!",
+    "sleepy"
+   ],
+   "EN": [
+    "Freezing minus two hundred degrees under starry sky!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_getting_an_eye_e": {
+  "title": "PLANETS GETTING AN EYE EXAM",
+  "scene": "aurora",
+  "name": "Eye Exam",
+  "lines": {
+   "JU": [
+    "My giant eye storm shrinks, but still Earth-sized!",
+    "shock"
+   ],
+   "NE": [
+    "Great Dark Spot vanished and reappeared in new spot!",
+    "calm"
+   ],
+   "VE": [
+    "Thick yellow clouds block seeing the night sky!",
+    "cry"
+   ],
+   "MA": [
+    "Global dust storms blind my surface for months!",
+    "angry"
+   ],
+   "SA": [
+    "Hexagon jet stream centered right on north pole!",
+    "cool"
+   ],
+   "MO": [
+    "Zero atmosphere, stars never twinkle from my view!",
+    "calm"
+   ],
+   "EA": [
+    "Humans look through millions of lenses at me!",
+    "love"
+   ],
+   "UR": [
+    "Faint outer rings only visible in infrared light!",
+    "cool"
+   ]
+  }
+ },
+ "planets_taking_a_lie_det": {
+  "title": "PLANETS TAKING A LIE DETECTOR TEST",
+  "scene": "nebula",
+  "name": "Polygraph Test",
+  "lines": {
+   "VE": [
+    "True! I spin clockwise, opposite of almost everyone!",
+    "cool"
+   ],
+   "MA": [
+    "True! Water ice caps sit on both poles!",
+    "happy"
+   ],
+   "JU": [
+    "True! More mass than all other planets combined!",
+    "cool"
+   ],
+   "SA": [
+    "True! I am less dense than liquid water!",
+    "happy"
+   ],
+   "UR": [
+    "Hydrogen sulfide clouds smell like rotten eggs, true!",
+    "shock"
+   ],
+   "PL": [
+    "True! Smaller than Earth's moon, but round!",
+    "cry"
+   ],
+   "GA": [
+    "True! Largest moon, even has a magnetic field!",
+    "cool"
+   ]
+  }
+ },
+ "planets_going_fishing": {
+  "title": "PLANETS GOING FISHING",
+  "scene": "ice",
+  "name": "Fishing Trip",
+  "lines": {
+   "EA": [
+    "Over one billion cubic kilometers of salty ocean!",
+    "love"
+   ],
+   "EU": [
+    "Ocean holds double Earth's water under ice!",
+    "cool"
+   ],
+   "EN": [
+    "One hundred ice geysers feeding Saturn's ring!",
+    "happy"
+   ],
+   "TI": [
+    "Methane lakes at minus three hundred degrees, chilly!",
+    "shiver"
+   ],
+   "MA": [
+    "Ancient rivers dried up three billion years ago!",
+    "cry"
+   ],
+   "VE": [
+    "Surface heat vaporizes any water in seconds!",
+    "angry"
+   ],
+   "GA": [
+    "Salty ocean buried under thick ice shell!",
+    "calm"
+   ],
+   "CE": [
+    "Occator crater shows proof of salty subterranean slush!",
+    "shock"
+   ]
+  }
+ },
+ "planets_building_a_house": {
+  "title": "PLANETS BUILDING A HOUSE",
+  "scene": "space",
+  "name": "Construction Site",
+  "lines": {
+   "VE": [
+    "Sulfuric acid rain melts normal brick and mortar!",
+    "angry"
+   ],
+   "MA": [
+    "Red iron oxide bricks available everywhere on surface!",
+    "cool"
+   ],
+   "JU": [
+    "No solid surface anywhere to lay a foundation!",
+    "shock"
+   ],
+   "SA": [
+    "Can I build using million-kilometer-wide icy roofs?",
+    "happy"
+   ],
+   "MO": [
+    "Lunar dust sticks to everything with sharp glass!",
+    "cry"
+   ],
+   "TI": [
+    "Rock-hard water ice serves as bedrock here!",
+    "shiver"
+   ],
+   "PB": [
+    "Gravity is near zero, your roof floats away!",
+    "shock"
+   ]
+  }
+ },
+ "planets_at_the_amusement": {
+  "title": "PLANETS AT THE AMUSEMENT PARK",
+  "scene": "party",
+  "name": "Amusement Park",
+  "lines": {
+   "JU": [
+    "My Great Red Spot spins faster than any teacup!",
+    "cool"
+   ],
+   "EA": [
+    "I give you a thousand-mile-an-hour spin ride!",
+    "happy"
+   ],
+   "UR": [
+    "I roll on my side like a tilt-a-whirl!",
+    "shock"
+   ],
+   "NE": [
+    "Super-sonic winds at twelve hundred miles per hour!",
+    "cool"
+   ],
+   "ME": [
+    "My rollercoaster year ends in just eighty-eight days!",
+    "happy"
+   ],
+   "PB": [
+    "I plunge closer to Mars each rollercoaster orbit!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_charging_their_p": {
+  "title": "PLANETS CHARGING THEIR PHONES",
+  "scene": "aurora",
+  "name": "Low Battery",
+  "lines": {
+   "SU": [
+    "Plug into me, I make four hundred septillion watts!",
+    "cool"
+   ],
+   "JU": [
+    "My magnetic field holds millions of volts naturally!",
+    "happy"
+   ],
+   "EA": [
+    "Auroras mean my solar-charged battery is glowing green!",
+    "happy"
+   ],
+   "ME": [
+    "Solar intensity here is ten times higher than Earth's!",
+    "shock"
+   ],
+   "UR": [
+    "My core generates almost no extra internal heat!",
+    "cry"
+   ],
+   "NE": [
+    "Somehow I radiate double the energy I receive!",
+    "shock"
+   ],
+   "PL": [
+    "Barely one watt of sunlight reaches my frozen heart!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_auditioning_for_": {
+  "title": "PLANETS AUDITIONING FOR A PLAY",
+  "scene": "space",
+  "name": "Drama Auditions",
+  "lines": {
+   "VE": [
+    "I play the villain: four hundred sixty degrees Celsius!",
+    "angry"
+   ],
+   "SA": [
+    "Look at my drama: thousands of glittering icy ringlets!",
+    "love"
+   ],
+   "MO": [
+    "I control the ocean tides with pure gravity pull!",
+    "cool"
+   ],
+   "TI": [
+    "I have nitrogen air and real methane rain clouds!",
+    "happy"
+   ],
+   "PB": [
+    "My tragic doom: crashing into Mars in fifty million!",
+    "cry"
+   ]
+  }
+ },
+ "planets_shopping_for_hat": {
+  "title": "PLANETS SHOPPING FOR HATS",
+  "scene": "rings",
+  "name": "Trying Hats",
+  "lines": {
+   "SA": [
+    "Nobody wears a hat wider than my icy rings!",
+    "cool"
+   ],
+   "MA": [
+    "My dry ice polar caps shrink and grow seasonally!",
+    "happy"
+   ],
+   "UR": [
+    "I wear my ring sideways over my frozen ears!",
+    "calm"
+   ],
+   "NE": [
+    "Fast dark vortex storms make the wildest storm cap!",
+    "calm"
+   ],
+   "PL": [
+    "My Sputnik Planitia heart is down near my equator!",
+    "cry"
+   ]
+  }
+ },
+ "escape_room": {
+  "title": "PLANETS AT THE ESCAPE ROOM",
+  "scene": "space",
+  "name": "Escape Room",
+  "lines": {
+   "SU": [
+    "I pull everything inside with heavy gravity!",
+    "cool"
+   ],
+   "ME": [
+    "I can escape in eighty-eight days!",
+    "happy"
+   ],
+   "VE": [
+    "My four-hundred-degree heat will melt the locks!",
+    "angry"
+   ],
+   "MA": [
+    "My rusty dust is jamming the door lock!",
+    "shock"
+   ],
+   "JU": [
+    "My strong gravity traps ninety-five moons!",
+    "cool"
+   ],
+   "SA": [
+    "My icy rings are blocking the secret exit!",
+    "cry"
+   ],
+   "UR": [
+    "I rotate sideways so the room is upside-down!",
+    "shock"
+   ]
+  }
+ },
+ "roller_coaster": {
+  "title": "PLANETS ON A ROLLER COASTER",
+  "scene": "party",
+  "name": "Roller Coaster",
+  "lines": {
+   "ME": [
+    "I speed at forty-seven kilometers per second!",
+    "cool"
+   ],
+   "VE": [
+    "My thick clouds block my view of drops!",
+    "shiver"
+   ],
+   "MA": [
+    "Olympus Mons was a way bigger drop!",
+    "cool"
+   ],
+   "JU": [
+    "I spin around once every ten hours!",
+    "happy"
+   ],
+   "SA": [
+    "Keep your hands inside my ice rings!",
+    "calm"
+   ],
+   "UR": [
+    "My ninety-eight degree tilt makes me dizzy!",
+    "shock"
+   ],
+   "PL": [
+    "My eccentric orbit loops outside the track!",
+    "happy"
+   ]
+  }
  }
 }
