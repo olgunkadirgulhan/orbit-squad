@@ -5552,6 +5552,23 @@
         "MO",
         "VE"
       ]
+    },
+    {
+      "id": "mNQ1F4BrMWs",
+      "date": "2026-12-05 19:54",
+      "kind": "short",
+      "title": "Planets At The Eye Doctor 🪐 #space",
+      "privacy": "public",
+      "situation": "eye_doctor",
+      "countries": [
+        "JU",
+        "PL",
+        "VE",
+        "ME"
+      ],
+      "scene": "space",
+      "kurgu": "classic",
+      "seed": 732409
     }
   ]
 }
