@@ -5569,6 +5569,24 @@
       "scene": "space",
       "kurgu": "classic",
       "seed": 732409
+    },
+    {
+      "id": "u-hMg3pt_5Q",
+      "date": "2026-12-05 20:54",
+      "kind": "short",
+      "title": "Planets At The Dentist (Coolest Fact?) 🏆 #solarsystem",
+      "privacy": "public",
+      "situation": "planets_at_the_dentist",
+      "countries": [
+        "EA",
+        "ME",
+        "SA",
+        "VE"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 425369,
+      "winner": 1
     }
   ]
 }
