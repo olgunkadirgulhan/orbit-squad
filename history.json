@@ -5751,6 +5751,23 @@
       "scene": "nebula",
       "kurgu": "five",
       "seed": 993374
+    },
+    {
+      "id": "GfyNXgk-H_8",
+      "date": "2026-12-06 18:54",
+      "kind": "short",
+      "title": "Solar System Facts: On A Roller Coaster 🚀",
+      "privacy": "public",
+      "situation": "roller_coaster",
+      "countries": [
+        "UR",
+        "ME",
+        "SA",
+        "PL"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 948100
     }
   ]
 }
