@@ -5733,6 +5733,24 @@
         "SA",
         "EA"
       ]
+    },
+    {
+      "id": "PPUSkshsXX4",
+      "date": "2026-12-06 16:54",
+      "kind": "short",
+      "title": "Solar System Facts: At The Post Office (5 Worlds) 🚀",
+      "privacy": "public",
+      "situation": "planets_at_the_post_offi",
+      "countries": [
+        "SU",
+        "ER",
+        "JU",
+        "PL",
+        "ME"
+      ],
+      "scene": "nebula",
+      "kurgu": "five",
+      "seed": 993374
     }
   ]
 }
