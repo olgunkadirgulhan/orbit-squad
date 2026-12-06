@@ -5768,6 +5768,24 @@
       "scene": "party",
       "kurgu": "classic",
       "seed": 948100
+    },
+    {
+      "id": "DcyiMIKfKAE",
+      "date": "2026-12-06 20:54",
+      "kind": "short",
+      "title": "Planets Visiting A Museum (Coolest Fact?) 🏆 #solarsystem",
+      "privacy": "public",
+      "situation": "visiting_museum",
+      "countries": [
+        "PL",
+        "JU",
+        "VE",
+        "EA"
+      ],
+      "scene": "aurora",
+      "kurgu": "crown",
+      "seed": 942155,
+      "winner": 0
     }
   ]
 }
