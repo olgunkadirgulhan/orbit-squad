@@ -594,6 +594,102 @@ LINES = {
   "planets_charging_their_p": [
    "Auroras mean my solar-charged battery is glowing green!",
    "happy"
+  ],
+  "planets_at_the_library": [
+   "I brought 8 billion human readers with me!",
+   "happy"
+  ],
+  "planets_going_skiing": [
+   "I have real snow at my poles!",
+   "happy"
+  ],
+  "planets_at_the_repair_sh": [
+   "My magnetic shield needs a quick tune-up!",
+   "cool"
+  ],
+  "planets_on_a_picnic": [
+   "My nitrogen atmosphere keeps the sandwiches fresh!",
+   "happy"
+  ],
+  "planets_doing_yoga": [
+   "Inhale oxygen, exhale carbon dioxide, smooth breathing!",
+   "calm"
+  ],
+  "planets_at_the_opera": [
+   "Listen to my whale songs and ocean choir!",
+   "happy"
+  ],
+  "planets_ordering_soup": [
+   "Salty water soup covers 70 percent of me!",
+   "love"
+  ],
+  "planets_at_the_hardware_": [
+   "I need ozone spray, ultraviolet rays are leaking!",
+   "shock"
+  ],
+  "planets_at_the_book_club": [
+   "My book has 8 million living species stories!",
+   "happy"
+  ],
+  "planets_taking_a_subway": [
+   "Subway full, carrying 8 billion passengers today!",
+   "happy"
+  ],
+  "planets_at_a_barbecue": [
+   "I have real wood fires and atmosphere!",
+   "love"
+  ],
+  "planets_trying_on_glasse": [
+   "My two polar caps look like bifocals!",
+   "cool"
+  ],
+  "planets_at_a_book_club": [
+   "My atmosphere holds all of Shakespeare's works!",
+   "love"
+  ],
+  "planets_in_the_kitchen": [
+   "I have oceans of salt water for seasoning!",
+   "happy"
+  ],
+  "planets_playing_dodgebal": [
+   "My thick atmosphere burns small incoming rocks!",
+   "cool"
+  ],
+  "planets_getting_a_massag": [
+   "My tectonic plates rub against each other daily!",
+   "shock"
+  ],
+  "planets_building_furnitu": [
+   "Our atmosphere burned the instruction booklet on entry!",
+   "cry"
+  ],
+  "planets_looking_at_old_p": [
+   "Remember when continent Pangea was one big piece?",
+   "happy"
+  ],
+  "planets_buying_a_car": [
+   "I need seats for eight billion human passengers!",
+   "shock"
+  ],
+  "planets_at_a_buffet": [
+   "Plants on my surface photosynthesize free solar rays!",
+   "happy"
+  ],
+  "planets_at_the_pool": [
+   "Seventy percent of my whole surface is ocean!",
+   "happy"
+  ],
+  "planets_playing_tag": [
+   "Moon tags along, locked in my orbit forever!",
+   "happy"
+  ],
+  "planets_at_a_talk_show": [
+   "I host millions of living species every day!",
+   "happy"
+  ],
+  "planets_at_a_library": [
+   "I brought eight billion humans to read books!",
+   "happy"
   ]
  },
  "VE": {
@@ -972,6 +1068,74 @@ LINES = {
   "roller_coaster": [
    "My thick clouds block my view of drops!",
    "shiver"
+  ],
+  "planets_at_the_library": [
+   "My sulfuric acid clouds melted my library card!",
+   "angry"
+  ],
+  "planets_at_the_repair_sh": [
+   "Fix my greenhouse effect, it is 900 degrees!",
+   "angry"
+  ],
+  "planets_doing_yoga": [
+   "I spin backwards, upside down pose is natural!",
+   "cool"
+  ],
+  "planets_playing_video_ga": [
+   "My controller melted in 90 atmospheres pressure!",
+   "cry"
+  ],
+  "planets_ordering_soup": [
+   "One sulfuric acid soup, extra hot please!",
+   "happy"
+  ],
+  "planets_at_the_book_club": [
+   "My chapter is hidden under thick orange clouds!",
+   "cool"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling extra heat, 900 degrees, cheap deal!",
+   "happy"
+  ],
+  "planets_at_a_barbecue": [
+   "I am 900 degrees, the hottest planet here!",
+   "happy"
+  ],
+  "planets_trying_on_glasse": [
+   "My thick sulfuric clouds block all clear views!",
+   "angry"
+  ],
+  "planets_ordering_at_a_bu": [
+   "My heat traps extra energy all day long!",
+   "angry"
+  ],
+  "planets_at_the_bakery": [
+   "My oven hits 900 degrees constantly inside!",
+   "angry"
+  ],
+  "planets_getting_a_massag": [
+   "My thick air squeezes me 90 times Earth!",
+   "shock"
+  ],
+  "planets_studying_for_a_t": [
+   "My thick clouds trap heat, dynamic greenhouse effect!",
+   "angry"
+  ],
+  "planets_looking_at_old_p": [
+   "I used to maybe have oceans back then!",
+   "cry"
+  ],
+  "planets_buying_a_car": [
+   "Does this car withstand nine hundred degree heat?",
+   "shock"
+  ],
+  "planets_playing_tag": [
+   "I tag backwards because I rotate upside down!",
+   "cool"
+  ],
+  "planets_at_a_library": [
+   "My thick carbon dioxide clouds muffle all sounds!",
+   "calm"
   ]
  },
  "JU": {
@@ -1486,6 +1650,86 @@ LINES = {
   "roller_coaster": [
    "I spin around once every ten hours!",
    "happy"
+  ],
+  "planets_at_the_library": [
+   "I need 95 bookmark clips for my moons!",
+   "shock"
+  ],
+  "planets_at_the_repair_sh": [
+   "Fix my Great Red Spot, it shrunk!",
+   "shock"
+  ],
+  "planets_doing_yoga": [
+   "I spin fast, 10 hours per rotation pose!",
+   "cool"
+  ],
+  "planets_playing_video_ga": [
+   "My magnetic field shield blocked your EMP attack!",
+   "cool"
+  ],
+  "planets_at_the_opera": [
+   "My radio waves sound like ocean waves!",
+   "cool"
+  ],
+  "planets_ordering_soup": [
+   "Liquid hydrogen broth, medium bowl of 1400 Earths!",
+   "cool"
+  ],
+  "planets_taking_a_subway": [
+   "Too big! I cannot fit in the tunnel!",
+   "shock"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling hydrogen gas, got 300 Earth masses worth!",
+   "cool"
+  ],
+  "planets_trying_on_glasse": [
+   "My Red Spot is one giant storm eye!",
+   "happy"
+  ],
+  "planets_at_a_book_club": [
+   "I read 95 moon stories every night!",
+   "happy"
+  ],
+  "planets_at_the_bakery": [
+   "My giant gas layers bake endless cream swirls!",
+   "cool"
+  ],
+  "planets_playing_dodgebal": [
+   "My gravity shields inner planets from asteroid hits!",
+   "cool"
+  ],
+  "planets_getting_a_massag": [
+   "My core pressure is 50 million atmospheres!",
+   "angry"
+  ],
+  "planets_at_the_arcade": [
+   "I won ninety-five moons from the claw machine!",
+   "happy"
+  ],
+  "planets_building_furnitu": [
+   "My gravity pull crushed the entire wooden table!",
+   "shock"
+  ],
+  "planets_looking_at_old_p": [
+   "My Great Red Spot was huge centuries ago!",
+   "shock"
+  ],
+  "planets_buying_a_car": [
+   "My massive mass needs strongest heavy duty engine!",
+   "cool"
+  ],
+  "planets_at_a_buffet": [
+   "I swallow asteroids to keep my giant size!",
+   "happy"
+  ],
+  "planets_playing_tag": [
+   "My giant gravity tags every passing asteroid visitor!",
+   "shock"
+  ],
+  "planets_at_a_talk_show": [
+   "My magnetic field is twenty thousand times Earth's!",
+   "shock"
   ]
  },
  "MA": {
@@ -1944,6 +2188,86 @@ LINES = {
   "roller_coaster": [
    "Olympus Mons was a way bigger drop!",
    "cool"
+  ],
+  "planets_going_skiing": [
+   "My dry ice caps are perfect for slope season!",
+   "cool"
+  ],
+  "planets_on_a_picnic": [
+   "Pass the rust chips, iron oxide is delicious!",
+   "cool"
+  ],
+  "planets_doing_yoga": [
+   "Stretching my spine, Olympus Mons is 13 miles tall!",
+   "happy"
+  ],
+  "planets_playing_video_ga": [
+   "Playing laser tag, my red sky is ready!",
+   "cool"
+  ],
+  "planets_at_the_opera": [
+   "My dust storms scream at 60 miles hour!",
+   "shock"
+  ],
+  "planets_at_the_hardware_": [
+   "Need paint, iron oxide turned me rust red!",
+   "angry"
+  ],
+  "planets_at_the_book_club": [
+   "I starred in Sci-Fi novels for two centuries!",
+   "cool"
+  ],
+  "planets_at_a_barbecue": [
+   "My Olympus Mons is triple Everest height!",
+   "cool"
+  ],
+  "planets_at_a_book_club": [
+   "My two moons Phobos and Deimos mean fear!",
+   "shock"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I lost my liquid water billions of years ago!",
+   "cry"
+  ],
+  "planets_at_the_bakery": [
+   "My rust powder makes red velvet cake colors!",
+   "happy"
+  ],
+  "planets_in_the_kitchen": [
+   "My water is frozen at my polar caps!",
+   "calm"
+  ],
+  "planets_playing_dodgebal": [
+   "Phobos drops closer by two meters every century!",
+   "angry"
+  ],
+  "planets_at_the_arcade": [
+   "I have the tallest volcano in this machine!",
+   "happy"
+  ],
+  "planets_studying_for_a_t": [
+   "My rusty iron dust covers every single page!",
+   "cool"
+  ],
+  "planets_building_furnitu": [
+   "I need extra screws for my gigantic canyon!",
+   "angry"
+  ],
+  "planets_looking_at_old_p": [
+   "Ancient rivers carved deep channels into my crust!",
+   "cool"
+  ],
+  "planets_at_the_pool": [
+   "My water is frozen solid at North pole!",
+   "shiver"
+  ],
+  "planets_playing_tag": [
+   "Phobos and Deimos chase me constantly in orbit!",
+   "calm"
+  ],
+  "planets_at_a_library": [
+   "Reading ancient history from my dry lake beds!",
+   "cool"
   ]
  },
  "ME": {
@@ -2277,6 +2601,62 @@ LINES = {
   ],
   "roller_coaster": [
    "I speed at forty-seven kilometers per second!",
+   "cool"
+  ],
+  "planets_at_the_library": [
+   "I read faster because my year is 88 days!",
+   "cool"
+  ],
+  "planets_going_skiing": [
+   "Skiing here? It's 800 degrees Fahrenheit, I'm melting!",
+   "cry"
+  ],
+  "planets_on_a_picnic": [
+   "No shade here, Sun light is 11 times brighter!",
+   "shock"
+  ],
+  "planets_playing_video_ga": [
+   "Speedrun champion, I orbit in 88 days!",
+   "happy"
+  ],
+  "planets_at_the_hardware_": [
+   "Need heat shield, surface gets 800 degrees!",
+   "cry"
+  ],
+  "planets_at_the_book_club": [
+   "Shortest biography! My year is just 88 days!",
+   "cool"
+  ],
+  "planets_taking_a_subway": [
+   "Express train! I travel 29 miles per second!",
+   "cool"
+  ],
+  "planets_at_a_barbecue": [
+   "My sun side hits 800 degrees Fahrenheit!",
+   "calm"
+  ],
+  "planets_trying_on_glasse": [
+   "No atmosphere means ultra sharp clear views!",
+   "happy"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I am small, but super dense with iron!",
+   "calm"
+  ],
+  "planets_getting_a_massag": [
+   "My crust shrank by four miles as I cooled!",
+   "cool"
+  ],
+  "planets_at_the_arcade": [
+   "I speed around the Sun in eighty-eight days!",
+   "shock"
+  ],
+  "planets_buying_a_car": [
+   "I complete four orbits around Sun each year!",
+   "cool"
+  ],
+  "planets_playing_tag": [
+   "I zoom at forty-seven kilometers per second!",
    "cool"
   ]
  },
@@ -2684,6 +3064,74 @@ LINES = {
   "roller_coaster": [
    "Keep your hands inside my ice rings!",
    "calm"
+  ],
+  "planets_at_the_library": [
+   "Quiet! My 146 moons are trying to study!",
+   "angry"
+  ],
+  "planets_at_the_repair_sh": [
+   "Can you polish all 7 ring main groups?",
+   "cool"
+  ],
+  "planets_playing_video_ga": [
+   "Collecting 100 ring collectibles, easy high score!",
+   "happy"
+  ],
+  "planets_at_the_opera": [
+   "My rings vibrate like fine violin strings!",
+   "love"
+  ],
+  "planets_at_the_hardware_": [
+   "I need ring tighteners for my rock particles!",
+   "cool"
+  ],
+  "planets_taking_a_subway": [
+   "My rings hit the subway ceiling, excuse me!",
+   "shock"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling ring ice dust, billions of tiny rocks!",
+   "happy"
+  ],
+  "planets_at_a_book_club": [
+   "My rings look like a giant shiny vinyl!",
+   "cool"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I eat gas, but I am lighter than water!",
+   "shock"
+  ],
+  "planets_at_the_bakery": [
+   "My rings are thin frozen ice crust treats!",
+   "love"
+  ],
+  "planets_playing_dodgebal": [
+   "My rings catch space dust like a glove!",
+   "happy"
+  ],
+  "planets_getting_a_massag": [
+   "My gas layers stretch out my oblateness!",
+   "calm"
+  ],
+  "planets_at_the_arcade": [
+   "My ring particles smash like pinballs every second!",
+   "cool"
+  ],
+  "planets_building_furnitu": [
+   "My rings are seven flat icy floating shelves!",
+   "happy"
+  ],
+  "planets_at_a_buffet": [
+   "My rings feed on colliding icy moon fragments!",
+   "cool"
+  ],
+  "planets_at_the_pool": [
+   "I could float in giant water tub easily!",
+   "happy"
+  ],
+  "planets_at_a_library": [
+   "Shhh, my dust rings need total peaceful quiet!",
+   "calm"
   ]
  },
  "UR": {
@@ -2942,6 +3390,70 @@ LINES = {
   "roller_coaster": [
    "My ninety-eight degree tilt makes me dizzy!",
    "shock"
+  ],
+  "planets_at_the_library": [
+   "I read sideways because my tilt is 98 degrees!",
+   "cool"
+  ],
+  "planets_going_skiing": [
+   "I'm minus 370 degrees, ultimate winter resort!",
+   "shiver"
+  ],
+  "planets_at_the_repair_sh": [
+   "My magnetic axis is off by 60 degrees!",
+   "shock"
+  ],
+  "planets_doing_yoga": [
+   "Rolling on my side, tilt angle 98 degrees!",
+   "sleepy"
+  ],
+  "planets_at_the_opera": [
+   "Silence! Sound cannot travel in my cold vacuum!",
+   "angry"
+  ],
+  "planets_at_the_hardware_": [
+   "Do you sell giant ice scrapers for methane?",
+   "shiver"
+  ],
+  "planets_at_the_book_club": [
+   "Discovered in 1781, a modern classic novel!",
+   "sleepy"
+  ],
+  "planets_trying_on_glasse": [
+   "I spin sideways, so my vision is tilted!",
+   "shock"
+  ],
+  "planets_in_the_kitchen": [
+   "My hydrogen sulfide clouds smell like rotten eggs!",
+   "angry"
+  ],
+  "planets_getting_a_massag": [
+   "I lie down on my side for centuries!",
+   "sleepy"
+  ],
+  "planets_studying_for_a_t": [
+   "I am the coldest planet in this room!",
+   "shiver"
+  ],
+  "planets_building_furnitu": [
+   "I built my table upside down on sideways!",
+   "cool"
+  ],
+  "planets_buying_a_car": [
+   "My atmospheric methane gives this car cool cyan!",
+   "happy"
+  ],
+  "planets_at_the_pool": [
+   "My mantle is hot dense icy fluid slush!",
+   "cool"
+  ],
+  "planets_at_a_talk_show": [
+   "I spin sideways with ninety-eight degree axis tilt!",
+   "cool"
+  ],
+  "planets_at_a_library": [
+   "My dark rings are quietest in the back!",
+   "sleepy"
   ]
  },
  "NE": {
@@ -3256,6 +3768,54 @@ LINES = {
   "planets_shopping_for_hat": [
    "Fast dark vortex storms make the wildest storm cap!",
    "calm"
+  ],
+  "planets_going_skiing": [
+   "My winds push me down slopes at 1200 mph!",
+   "shock"
+  ],
+  "planets_playing_video_ga": [
+   "Lag spike! I am 3 billion miles away!",
+   "angry"
+  ],
+  "planets_ordering_soup": [
+   "Hot slushy ocean soup, methane flavored!",
+   "shiver"
+  ],
+  "planets_at_the_book_club": [
+   "Discovered by math first, genius plot twist!",
+   "shock"
+  ],
+  "planets_taking_a_subway": [
+   "Next stop takes 165 Earth years to reach!",
+   "sleepy"
+  ],
+  "planets_trying_on_glasse": [
+   "My blue methane clouds blur my faint rings!",
+   "cry"
+  ],
+  "planets_at_a_book_club": [
+   "It took 165 years to finish one chapter!",
+   "sleepy"
+  ],
+  "planets_at_the_bakery": [
+   "My frozen methane frosting is electric dark blue!",
+   "happy"
+  ],
+  "planets_getting_a_massag": [
+   "My diamond rain massages my deep interior core!",
+   "love"
+  ],
+  "planets_at_the_arcade": [
+   "My supersonic winds blow all tickets right away!",
+   "angry"
+  ],
+  "planets_buying_a_car": [
+   "It takes me one-sixty-five Earth years to drive!",
+   "sleepy"
+  ],
+  "planets_playing_tag": [
+   "I am four billion kilometers away, can't tag!",
+   "shiver"
   ]
  },
  "PL": {
@@ -3542,6 +4102,62 @@ LINES = {
   "roller_coaster": [
    "My eccentric orbit loops outside the track!",
    "happy"
+  ],
+  "planets_at_the_library": [
+   "I'm in the small book section, maybe!",
+   "calm"
+  ],
+  "planets_going_skiing": [
+   "My nitrogen ice slopes are cold and lonely!",
+   "cry"
+  ],
+  "planets_on_a_picnic": [
+   "I sit far away, 4 billion miles back!",
+   "calm"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling dwarf planet status, maybe worth a coin!",
+   "calm"
+  ],
+  "planets_at_a_barbecue": [
+   "My ice will melt at minus 370 degrees!",
+   "cry"
+  ],
+  "planets_at_a_book_club": [
+   "I got demoted to dwarf novel status!",
+   "cry"
+  ],
+  "planets_in_the_kitchen": [
+   "My fridge is fixed at minus 380 degrees!",
+   "shiver"
+  ],
+  "planets_at_the_arcade": [
+   "I got demoted from the high score leaderboard!",
+   "cry"
+  ],
+  "planets_studying_for_a_t": [
+   "My orbit crosses Neptune, so I study elsewhere!",
+   "calm"
+  ],
+  "planets_looking_at_old_p": [
+   "In nineteen thirty I was considered a planet!",
+   "cry"
+  ],
+  "planets_at_a_buffet": [
+   "My small surface only eats nitrogen ice flakes!",
+   "sleepy"
+  ],
+  "planets_playing_tag": [
+   "My eccentric tilt orbit cuts right past Neptune!",
+   "cool"
+  ],
+  "planets_at_a_talk_show": [
+   "I have five moons despite dwarf status, folks!",
+   "cool"
+  ],
+  "planets_at_a_library": [
+   "My library card expired when demoted dwarf planet!",
+   "cry"
   ]
  },
  "MO": {
@@ -3840,6 +4456,26 @@ LINES = {
   "planets_auditioning_for_": [
    "I control the ocean tides with pure gravity pull!",
    "cool"
+  ],
+  "planets_doing_yoga": [
+   "Tidally locked pose, same face facing Earth forever!",
+   "calm"
+  ],
+  "planets_taking_a_subway": [
+   "I ride right behind Earth, 240,000 miles away!",
+   "happy"
+  ],
+  "planets_trying_on_glasse": [
+   "I only show one side to Earth always!",
+   "calm"
+  ],
+  "planets_at_the_bakery": [
+   "My regolith soil looks like dry gray flour!",
+   "calm"
+  ],
+  "planets_building_furnitu": [
+   "I lock spin, showing one side forever!",
+   "sleepy"
   ]
  },
  "TI": {
@@ -3998,6 +4634,18 @@ LINES = {
   "planets_auditioning_for_": [
    "I have nitrogen air and real methane rain clouds!",
    "happy"
+  ],
+  "planets_on_a_picnic": [
+   "I brought liquid methane juice boxes!",
+   "cool"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling liquid methane lakes, very rare collector item!",
+   "cool"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I eat frozen methane and nitrogen soup daily!",
+   "love"
   ]
  },
  "EU": {
@@ -4103,6 +4751,34 @@ LINES = {
   ],
   "planets_going_fishing": [
    "Ocean holds double Earth's water under ice!",
+   "cool"
+  ],
+  "planets_at_the_repair_sh": [
+   "Check my underground ocean for cracks, please!",
+   "calm"
+  ],
+  "planets_ordering_soup": [
+   "Salty liquid water under 10 miles ice!",
+   "calm"
+  ],
+  "planets_at_a_flea_market": [
+   "Selling salt water, hidden under 10 miles ice!",
+   "cry"
+  ],
+  "planets_at_the_bakery": [
+   "I have a thick smooth icy outer crust!",
+   "cool"
+  ],
+  "planets_at_the_arcade": [
+   "My underground ocean hides hidden secret bonus levels!",
+   "cool"
+  ],
+  "planets_at_the_pool": [
+   "My ocean is hidden under miles of ice!",
+   "cool"
+  ],
+  "planets_at_a_library": [
+   "Quiet ocean hidden beneath thick icy outer shell!",
    "cool"
   ]
  },
@@ -4234,6 +4910,38 @@ LINES = {
   "planets_at_a_pet_store": [
    "Volcanic plumes shoot three hundred kilometers high!",
    "shock"
+  ],
+  "planets_at_the_repair_sh": [
+   "I have 400 active volcanoes bursting open!",
+   "angry"
+  ],
+  "planets_at_the_opera": [
+   "My magma jets yell louder than opera singers!",
+   "shock"
+  ],
+  "planets_ordering_soup": [
+   "Sulfur soup with extra molten lava crunch!",
+   "angry"
+  ],
+  "planets_at_a_barbecue": [
+   "My lava lakes reach 2 thousand degrees!",
+   "angry"
+  ],
+  "planets_in_the_kitchen": [
+   "I make 400 active volcano soups daily!",
+   "cool"
+  ],
+  "planets_building_furnitu": [
+   "My four hundred volcanoes keep melting the glue!",
+   "angry"
+  ],
+  "planets_at_a_buffet": [
+   "Tidal forces heat my core like a microwave!",
+   "shock"
+  ],
+  "planets_at_a_talk_show": [
+   "I erupt lava active volcanoes into empty space!",
+   "angry"
   ]
  },
  "CE": {
@@ -4372,6 +5080,26 @@ LINES = {
   "planets_going_fishing": [
    "Occator crater shows proof of salty subterranean slush!",
    "shock"
+  ],
+  "planets_on_a_picnic": [
+   "I am small, under 1 percent Earth's mass!",
+   "sleepy"
+  ],
+  "planets_at_the_hardware_": [
+   "Buying rock anchors, I live in Asteroid Belt!",
+   "cool"
+  ],
+  "planets_playing_dodgebal": [
+   "I dodge Jupiter and Mars in the belt!",
+   "calm"
+  ],
+  "planets_building_furnitu": [
+   "I am the biggest asteroid in this drawer!",
+   "cool"
+  ],
+  "planets_at_a_library": [
+   "I am quietly hiding inside main asteroid belt!",
+   "shiver"
   ]
  },
  "SU": {
@@ -4582,6 +5310,42 @@ LINES = {
   "escape_room": [
    "I pull everything inside with heavy gravity!",
    "cool"
+  ],
+  "planets_on_a_picnic": [
+   "I brought 99 percent of solar mass snacks!",
+   "happy"
+  ],
+  "planets_at_the_opera": [
+   "I sing in plasma, 15 million degrees core pitch!",
+   "cool"
+  ],
+  "planets_at_the_book_club": [
+   "I published my story 4 billion years ago!",
+   "happy"
+  ],
+  "planets_at_a_barbecue": [
+   "My core hits 27 million degrees Fahrenheit!",
+   "cool"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I hold 99 percent of all mass here!",
+   "cool"
+  ],
+  "planets_in_the_kitchen": [
+   "My fusion reaction turns hydrogen into helium!",
+   "cool"
+  ],
+  "planets_studying_for_a_t": [
+   "I hold ninety-nine percent of solar system mass!",
+   "cool"
+  ],
+  "planets_looking_at_old_p": [
+   "Five billion years ago, I was just dust!",
+   "calm"
+  ],
+  "planets_at_a_talk_show": [
+   "I burn six hundred million tons hydrogen constantly!",
+   "cool"
   ]
  },
  "ER": {
@@ -4648,6 +5412,18 @@ LINES = {
   "planets_running_a_marath": [
    "Five hundred fifty-seven years to finish this race!",
    "shock"
+  ],
+  "planets_at_the_hardware_": [
+   "I need a long range anchor, extreme orbit!",
+   "calm"
+  ],
+  "planets_ordering_at_a_bu": [
+   "I am small but super icy and dense!",
+   "shiver"
+  ],
+  "planets_buying_a_car": [
+   "I am way out past Pluto's distant parking!",
+   "shiver"
   ]
  },
  "GA": {
@@ -4714,6 +5490,18 @@ LINES = {
   "planets_going_fishing": [
    "Salty ocean buried under thick ice shell!",
    "calm"
+  ],
+  "planets_doing_yoga": [
+   "I am larger than Mercury, deep stretch!",
+   "cool"
+  ],
+  "planets_in_the_kitchen": [
+   "I have more ocean water than Earth does!",
+   "love"
+  ],
+  "planets_at_the_pool": [
+   "I am bigger than Mercury with salty water!",
+   "cool"
   ]
  },
  "PB": {
@@ -4780,6 +5568,26 @@ LINES = {
   "planets_auditioning_for_": [
    "My tragic doom: crashing into Mars in fifty million!",
    "cry"
+  ],
+  "planets_playing_video_ga": [
+   "I orbit 3 times a day, quick combo!",
+   "happy"
+  ],
+  "planets_taking_a_subway": [
+   "I complete 3 subway loops every Mars day!",
+   "cool"
+  ],
+  "planets_playing_dodgebal": [
+   "I will hit Mars in 50 million years!",
+   "happy"
+  ],
+  "planets_buying_a_car": [
+   "I orbit Mars three times every single day!",
+   "happy"
+  ],
+  "planets_playing_tag": [
+   "I spiral closer to Mars each passing orbit!",
+   "shock"
   ]
  },
  "EN": {
@@ -4869,6 +5677,22 @@ LINES = {
   ],
   "planets_going_fishing": [
    "One hundred ice geysers feeding Saturn's ring!",
+   "happy"
+  ],
+  "planets_going_skiing": [
+   "I spray icy geysers right onto the track!",
+   "happy"
+  ],
+  "planets_ordering_soup": [
+   "Ice soup squirted 200 miles into space!",
+   "happy"
+  ],
+  "planets_at_a_barbecue": [
+   "I will put out fires with ice geysers!",
+   "shock"
+  ],
+  "planets_at_the_pool": [
+   "I spray water jets directly into space outer!",
    "happy"
   ]
  }
