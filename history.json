@@ -5821,6 +5821,23 @@
       "scene": "nebula",
       "kurgu": "classic",
       "seed": 110762
+    },
+    {
+      "id": "LiKMAE-NMwI",
+      "date": "2026-12-07 20:54",
+      "kind": "short",
+      "title": "Planets Running A Marathon 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_running_a_marath",
+      "countries": [
+        "VE",
+        "EA",
+        "ME",
+        "JU"
+      ],
+      "scene": "rings",
+      "kurgu": "classic",
+      "seed": 737555
     }
   ]
 }
