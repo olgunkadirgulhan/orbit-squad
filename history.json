@@ -5786,6 +5786,24 @@
       "kurgu": "crown",
       "seed": 942155,
       "winner": 0
+    },
+    {
+      "id": "iPP6hdV7zkQ",
+      "date": "2026-12-07 16:54",
+      "kind": "short",
+      "title": "Planets Renting An Apartment 🌍 5 Worlds React #planets",
+      "privacy": "public",
+      "situation": "renting_apartment",
+      "countries": [
+        "PL",
+        "EA",
+        "ME",
+        "SA",
+        "JU"
+      ],
+      "scene": "space",
+      "kurgu": "five",
+      "seed": 842908
     }
   ]
 }
