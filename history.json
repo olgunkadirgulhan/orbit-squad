@@ -5874,6 +5874,23 @@
       "scene": "belt",
       "kurgu": "five",
       "seed": 466956
+    },
+    {
+      "id": "BbEZudnvYWE",
+      "date": "2026-12-08 20:54",
+      "kind": "short",
+      "title": "Planets Calling Tech Support 😂 #planets",
+      "privacy": "public",
+      "situation": "tech_support",
+      "countries": [
+        "SA",
+        "ME",
+        "EA",
+        "JU"
+      ],
+      "scene": "aurora",
+      "kurgu": "classic",
+      "seed": 187292
     }
   ]
 }
