@@ -5856,6 +5856,24 @@
       "kurgu": "crown",
       "seed": 772152,
       "winner": 2
+    },
+    {
+      "id": "AwaZxUqQgvI",
+      "date": "2026-12-08 18:55",
+      "kind": "short",
+      "title": "Planets Getting An Eye Exam: 5 Space Facts 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_getting_an_eye_e",
+      "countries": [
+        "EA",
+        "JU",
+        "UR",
+        "VE",
+        "SA"
+      ],
+      "scene": "belt",
+      "kurgu": "five",
+      "seed": 466956
     }
   ]
 }
