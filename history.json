@@ -5891,6 +5891,135 @@
       "scene": "aurora",
       "kurgu": "classic",
       "seed": 187292
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode",
+      "title": "10 Real Space Facts, Told by the Planets 🚀 | Episode 25",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "planets_running_a_marath",
+      "countries": [
+        "VE",
+        "ME",
+        "MA",
+        "JU"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "gym",
+      "countries": [
+        "MO",
+        "MA",
+        "JU",
+        "GA"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "planets_watching_a_movie",
+      "countries": [
+        "NE",
+        "SA",
+        "ME",
+        "VE"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "volcano",
+      "countries": [
+        "EA",
+        "EU",
+        "NE",
+        "JU"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "planets_getting_hair_don",
+      "countries": [
+        "VE",
+        "SA",
+        "UR",
+        "EA"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "olympics",
+      "countries": [
+        "EA",
+        "VE",
+        "JU",
+        "CE"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "seasons",
+      "countries": [
+        "JU",
+        "VE",
+        "EA",
+        "NE"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "reply",
+      "countries": [
+        "SA",
+        "MA",
+        "ER",
+        "NE"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "school",
+      "countries": [
+        "ER",
+        "MA",
+        "JU",
+        "NE"
+      ]
+    },
+    {
+      "id": "DMA7I-1RAW4",
+      "date": "2026-12-09 03:07",
+      "kind": "episode-part",
+      "situation": "drifting",
+      "countries": [
+        "EA",
+        "NE",
+        "SA",
+        "MA"
+      ]
     }
   ]
 }
