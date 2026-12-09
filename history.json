@@ -6038,6 +6038,23 @@
       "scene": "volcano",
       "kurgu": "five",
       "seed": 239246
+    },
+    {
+      "id": "2e9JxvjCD84",
+      "date": "2026-12-09 18:55",
+      "kind": "short",
+      "title": "Planets Receiving A Valentine 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_receiving_a_vale",
+      "countries": [
+        "EA",
+        "VE",
+        "PL",
+        "JU"
+      ],
+      "scene": "rings",
+      "kurgu": "classic",
+      "seed": 71137
     }
   ]
 }
