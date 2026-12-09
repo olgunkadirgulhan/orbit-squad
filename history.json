@@ -6055,6 +6055,24 @@
       "scene": "rings",
       "kurgu": "classic",
       "seed": 71137
+    },
+    {
+      "id": "BlOFiZ2rZgI",
+      "date": "2026-12-09 20:54",
+      "kind": "short",
+      "title": "Planets Building A Snowman: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "building_a_snowman",
+      "countries": [
+        "TI",
+        "JU",
+        "EN",
+        "PL"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 325711,
+      "winner": 2
     }
   ]
 }
