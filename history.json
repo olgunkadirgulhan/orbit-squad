@@ -6073,6 +6073,23 @@
       "kurgu": "crown",
       "seed": 325711,
       "winner": 2
+    },
+    {
+      "id": "nh5GwpzPkLI",
+      "date": "2026-12-10 16:55",
+      "kind": "short",
+      "title": "POV: Planets Getting A Massage 😂 #space",
+      "privacy": "public",
+      "situation": "planets_getting_a_massag",
+      "countries": [
+        "NE",
+        "EA",
+        "UR",
+        "SA"
+      ],
+      "scene": "space",
+      "kurgu": "classic",
+      "seed": 305972
     }
   ]
 }
