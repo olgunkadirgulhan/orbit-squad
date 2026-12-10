@@ -6090,6 +6090,24 @@
       "scene": "space",
       "kurgu": "classic",
       "seed": 305972
+    },
+    {
+      "id": "_0ugdvJ6XBE",
+      "date": "2026-12-10 18:55",
+      "kind": "short",
+      "title": "Planets Stuck In Traffic (Coolest Fact?) 🏆 #solarsystem",
+      "privacy": "public",
+      "situation": "stuck_in_traffic",
+      "countries": [
+        "CE",
+        "PL",
+        "EA",
+        "VE"
+      ],
+      "scene": "sunlit",
+      "kurgu": "crown",
+      "seed": 528281,
+      "winner": 3
     }
   ]
 }
