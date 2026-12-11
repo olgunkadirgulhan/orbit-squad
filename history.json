@@ -6290,6 +6290,23 @@
       "scene": "space",
       "kurgu": "classic",
       "seed": 586410
+    },
+    {
+      "id": "qP0QqH4gm0A",
+      "date": "2026-12-11 20:55",
+      "kind": "short",
+      "title": "Solar System Facts: At A Pet Store 🚀",
+      "privacy": "public",
+      "situation": "planets_at_a_pet_store",
+      "countries": [
+        "MO",
+        "CE",
+        "MA",
+        "EA"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 433241
     }
   ]
 }
