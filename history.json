@@ -6273,6 +6273,23 @@
       "kurgu": "crown",
       "seed": 676426,
       "winner": 0
+    },
+    {
+      "id": "XGPBQtmlHqg",
+      "date": "2026-12-11 18:55",
+      "kind": "short",
+      "title": "Planets Building A House 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_building_a_house",
+      "countries": [
+        "PB",
+        "VE",
+        "JU",
+        "MA"
+      ],
+      "scene": "space",
+      "kurgu": "classic",
+      "seed": 586410
     }
   ]
 }
