@@ -6255,6 +6255,24 @@
         "MO",
         "MA"
       ]
+    },
+    {
+      "id": "ieKmvKb8BI4",
+      "date": "2026-12-11 16:54",
+      "kind": "short",
+      "title": "Planets At A Buffet: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_at_a_buffet",
+      "countries": [
+        "EA",
+        "IO",
+        "PL",
+        "SA"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 676426,
+      "winner": 0
     }
   ]
 }
