@@ -6325,6 +6325,24 @@
       "scene": "sunlit",
       "kurgu": "five",
       "seed": 553949
+    },
+    {
+      "id": "Ry5sYsQYhrU",
+      "date": "2026-12-12 18:55",
+      "kind": "short",
+      "title": "Which Planet Has the Coolest Answer? At The Amusement Park 👑 #space",
+      "privacy": "public",
+      "situation": "amusement_park",
+      "countries": [
+        "UR",
+        "EA",
+        "SU",
+        "MO"
+      ],
+      "scene": "ice",
+      "kurgu": "crown",
+      "seed": 617247,
+      "winner": 1
     }
   ]
 }
