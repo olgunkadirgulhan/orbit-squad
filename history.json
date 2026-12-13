@@ -6506,6 +6506,24 @@
       "scene": "ice",
       "kurgu": "classic",
       "seed": 724780
+    },
+    {
+      "id": "jrm4PWmA13o",
+      "date": "2026-12-13 18:55",
+      "kind": "short",
+      "title": "Which Planet Has the Coolest Answer? Going Skiing 👑 #space",
+      "privacy": "public",
+      "situation": "planets_going_skiing",
+      "countries": [
+        "EN",
+        "EA",
+        "PL",
+        "UR"
+      ],
+      "scene": "sunlit",
+      "kurgu": "crown",
+      "seed": 543227,
+      "winner": 2
     }
   ]
 }
