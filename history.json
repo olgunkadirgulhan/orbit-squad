@@ -6524,6 +6524,24 @@
       "kurgu": "crown",
       "seed": 543227,
       "winner": 2
+    },
+    {
+      "id": "egOUpAPWhEo",
+      "date": "2026-12-13 20:54",
+      "kind": "short",
+      "title": "Planets Buying A Car: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "planets_buying_a_car",
+      "countries": [
+        "PB",
+        "EA",
+        "ER",
+        "VE"
+      ],
+      "scene": "eclipse",
+      "kurgu": "crown",
+      "seed": 234766,
+      "winner": 2
     }
   ]
 }
