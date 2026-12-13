@@ -6360,6 +6360,135 @@
       "scene": "rings",
       "kurgu": "classic",
       "seed": 736792
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode",
+      "title": "Planets Answer 10 Space Questions 🪐 Orbit Squad Episode 27",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "visitors",
+      "countries": [
+        "SA",
+        "MA",
+        "IO",
+        "TI"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "changed",
+      "countries": [
+        "SU",
+        "MA",
+        "SA",
+        "ME"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "planets_baking_a_cake",
+      "countries": [
+        "EA",
+        "JU",
+        "SA",
+        "VE"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "bedtime",
+      "countries": [
+        "VE",
+        "UR",
+        "EA",
+        "MA"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "planets_ordering_at_the_",
+      "countries": [
+        "VE",
+        "UR",
+        "MA",
+        "ME"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "bright",
+      "countries": [
+        "SA",
+        "VE",
+        "MA",
+        "JU"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "planets_at_a_pet_store",
+      "countries": [
+        "CE",
+        "MO",
+        "MA",
+        "PB"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "round",
+      "countries": [
+        "JU",
+        "SA",
+        "MO",
+        "EA"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "shield",
+      "countries": [
+        "JU",
+        "MA",
+        "SU",
+        "VE"
+      ]
+    },
+    {
+      "id": "PQqXMg7kJkk",
+      "date": "2026-12-13 07:19",
+      "kind": "episode-part",
+      "situation": "planets_at_the_library",
+      "countries": [
+        "SA",
+        "EA",
+        "UR",
+        "VE"
+      ]
     }
   ]
 }
