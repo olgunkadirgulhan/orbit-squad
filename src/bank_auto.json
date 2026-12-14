@@ -3462,5 +3462,1031 @@
     "cry"
    ]
   }
+ },
+ "planets_trying_to_sunbat": {
+  "title": "PLANETS TRYING TO SUNBATHE",
+  "scene": "sunlit",
+  "name": "Sunbathing",
+  "lines": {
+   "ME": [
+    "I am eight hundred degrees Fahrenheit! No tan needed!",
+    "cool"
+   ],
+   "VE": [
+    "My greenhouse clouds block the view entirely.",
+    "cry"
+   ],
+   "EA": [
+    "Ozone protects me from the worst radiation!",
+    "happy"
+   ],
+   "MA": [
+    "My thin atmosphere gives zero sun protection.",
+    "shiver"
+   ],
+   "JU": [
+    "I generate more heat than I absorb!",
+    "cool"
+   ],
+   "UR": [
+    "I am negative three hundred fifty degrees! Help!",
+    "shiver"
+   ],
+   "PL": [
+    "The Sun is just a bright star here.",
+    "calm"
+   ]
+  }
+ },
+ "planets_at_a_water_park": {
+  "title": "PLANETS AT A WATER PARK",
+  "scene": "sunlit",
+  "name": "Water Park",
+  "lines": {
+   "EA": [
+    "Seventy percent of my surface is covered in water!",
+    "happy"
+   ],
+   "EU": [
+    "My subsurface ocean has more water than Earth!",
+    "cool"
+   ],
+   "TI": [
+    "I have liquid methane lakes, not water!",
+    "shock"
+   ],
+   "EN": [
+    "My geysers blast water vapor into space!",
+    "happy"
+   ],
+   "MA": [
+    "All my liquid water dried up billions ago!",
+    "cry"
+   ],
+   "NE": [
+    "I have a deep mantle of icy fluids!",
+    "calm"
+   ],
+   "ME": [
+    "Water? I only have trace ice in craters!",
+    "shock"
+   ]
+  }
+ },
+ "planets_in_a_haunted_hou": {
+  "title": "PLANETS IN A HAUNTED HOUSE",
+  "scene": "space",
+  "name": "Haunted House",
+  "lines": {
+   "NE": [
+    "My winds roar at twelve hundred miles per hour!",
+    "shock"
+   ],
+   "VE": [
+    "My pressure will crush you like a soda can!",
+    "angry"
+   ],
+   "UR": [
+    "My forty-two year long night is super eerie!",
+    "shock"
+   ],
+   "IO": [
+    "Four hundred active volcanoes scream constantly!",
+    "happy"
+   ],
+   "MO": [
+    "The dark side is actually lit by sunlight!",
+    "calm"
+   ],
+   "SA": [
+    "My rings are made of icy ghostly debris!",
+    "shiver"
+   ]
+  }
+ },
+ "planets_at_a_science_fai": {
+  "title": "PLANETS AT A SCIENCE FAIR",
+  "scene": "belt",
+  "name": "Science Fair",
+  "lines": {
+   "CE": [
+    "I am the biggest object in the asteroid belt!",
+    "cool"
+   ],
+   "GA": [
+    "I am larger than the planet Mercury!",
+    "happy"
+   ],
+   "JU": [
+    "My magnetic field is twenty thousand times Earth's!",
+    "cool"
+   ],
+   "SA": [
+    "I float in water because my density is low!",
+    "happy"
+   ],
+   "MA": [
+    "My volcano Olympus Mons is three times Everest!",
+    "shock"
+   ],
+   "EA": [
+    "I am the only planet with known life!",
+    "happy"
+   ],
+   "SU": [
+    "I hold ninety-nine percent of solar system mass!",
+    "cool"
+   ],
+   "ER": [
+    "I am more massive than Pluto!",
+    "angry"
+   ]
+  }
+ },
+ "planets_at_an_ice_skatin": {
+  "title": "PLANETS AT AN ICE SKATING RINK",
+  "scene": "ice",
+  "name": "Ice Rink",
+  "lines": {
+   "PL": [
+    "My surface is ice at minus three hundred ninety!",
+    "shiver"
+   ],
+   "EN": [
+    "My icy crust reflects almost all sunlight!",
+    "happy"
+   ],
+   "EU": [
+    "My ice shell is miles thick!",
+    "cool"
+   ],
+   "UR": [
+    "I am the coldest planet in the system!",
+    "shiver"
+   ],
+   "VE": [
+    "I melted all my skates at nine hundred degrees!",
+    "angry"
+   ],
+   "EA": [
+    "My polar ice caps are shrinking!",
+    "cry"
+   ],
+   "MO": [
+    "I have water ice hidden in deep craters!",
+    "calm"
+   ]
+  }
+ },
+ "planets_taking_a_group_p": {
+  "title": "PLANETS TAKING A GROUP PHOTO",
+  "scene": "space",
+  "name": "Group Photo",
+  "lines": {
+   "JU": [
+    "Fit all ninety moons in the frame!",
+    "happy"
+   ],
+   "SA": [
+    "Angle the camera to show my glorious rings!",
+    "cool"
+   ],
+   "UR": [
+    "Tilt sideways, that is my natural pose!",
+    "cool"
+   ],
+   "ME": [
+    "Put me up front, I am closest!",
+    "happy"
+   ],
+   "NE": [
+    "I am way back here in the dark!",
+    "cry"
+   ],
+   "EA": [
+    "Cheese! Show off your oceans!",
+    "happy"
+   ],
+   "MA": [
+    "Filter out my red dust, please!",
+    "calm"
+   ],
+   "PL": [
+    "Did someone crop me out of the picture?",
+    "cry"
+   ],
+   "SU": [
+    "I light up every single one of you!",
+    "happy"
+   ]
+  }
+ },
+ "planets_as_babysitters": {
+  "title": "PLANETS AS BABYSITTERS",
+  "scene": "space",
+  "name": "Babysitting",
+  "lines": {
+   "JU": [
+    "My gravity shields you from incoming asteroids!",
+    "cool"
+   ],
+   "SA": [
+    "I have over one hundred moons to entertain!",
+    "happy"
+   ],
+   "EA": [
+    "Time for bed, one spin is twenty-four hours!",
+    "sleepy"
+   ],
+   "VE": [
+    "One day here takes two hundred forty-three Earth days!",
+    "shock"
+   ],
+   "MA": [
+    "I have two tiny moons named Fear and Panic!",
+    "shock"
+   ],
+   "PB": [
+    "Hey! Phobos means fear, I am harmless!",
+    "angry"
+   ],
+   "MO": [
+    "I pull the ocean tides while you sleep!",
+    "calm"
+   ],
+   "ME": [
+    "I spin three times every two orbits!",
+    "cool"
+   ]
+  }
+ },
+ "planets_going_scuba_divi": {
+  "title": "PLANETS GOING SCUBA DIVING",
+  "scene": "ice",
+  "name": "Scuba Diving",
+  "lines": {
+   "EU": [
+    "My underwater ocean is double Earth's ocean volume!",
+    "happy"
+   ],
+   "TI": [
+    "Do not drink methane in my polar seas!",
+    "shock"
+   ],
+   "EN": [
+    "Ocean water shoots out of my south pole!",
+    "cool"
+   ],
+   "EA": [
+    "Our deepest dive reached seven miles down!",
+    "cool"
+   ],
+   "JU": [
+    "My liquid metallic hydrogen ocean is thousands deep!",
+    "shock"
+   ],
+   "NE": [
+    "My icy water ocean is under extreme pressure!",
+    "calm"
+   ],
+   "MA": [
+    "Ancient ocean traces are buried under dust!",
+    "cry"
+   ]
+  }
+ },
+ "planets_playing_mini_gol": {
+  "title": "PLANETS PLAYING MINI GOLF",
+  "scene": "space",
+  "name": "Mini Golf",
+  "lines": {
+   "ME": [
+    "No atmosphere means zero wind resistance on my shot!",
+    "cool"
+   ],
+   "MA": [
+    "Lower gravity makes my ball fly three times farther!",
+    "happy"
+   ],
+   "EA": [
+    "One g gravity keeps the ball right on target!",
+    "calm"
+   ],
+   "JU": [
+    "My strong gravity pulled your ball into my trap!",
+    "cool"
+   ],
+   "SA": [
+    "My rings make the ultimate obstacle course!",
+    "happy"
+   ],
+   "UR": [
+    "I hit the ball sideways like my rotation axis!",
+    "cool"
+   ],
+   "PL": [
+    "My tilted orbit made me miss the hole entirely!",
+    "cry"
+   ]
+  }
+ },
+ "planets_at_a_slumber_par": {
+  "title": "PLANETS AT A SLUMBER PARTY",
+  "scene": "party",
+  "name": "Slumber Party",
+  "lines": {
+   "EA": [
+    "Night lasts twelve hours near my equator!",
+    "sleepy"
+   ],
+   "UR": [
+    "My winter night lasts forty-two straight years!",
+    "sleepy"
+   ],
+   "ME": [
+    "Nighttime here drops to minus two hundred ninety!",
+    "shiver"
+   ],
+   "JU": [
+    "I only sleep five hours before sunrise!",
+    "happy"
+   ],
+   "MO": [
+    "I lock one face toward Earth all night!",
+    "calm"
+   ],
+   "SA": [
+    "My polar hexagon storm never goes to sleep!",
+    "cool"
+   ]
+  }
+ },
+ "planets_wearing_sunglass": {
+  "title": "PLANETS WEARING SUNGLASSES",
+  "scene": "sunlit",
+  "name": "Sunglasses",
+  "lines": {
+   "ME": [
+    "I am closest to the Sun, extra protection!",
+    "cool"
+   ],
+   "VE": [
+    "Thick sulfuric acid clouds act like natural shades!",
+    "cool"
+   ],
+   "EA": [
+    "My atmosphere scatters blue light all day long!",
+    "happy"
+   ],
+   "MA": [
+    "Sunsets here look blue through the fine dust!",
+    "shock"
+   ],
+   "NE": [
+    "The Sun looks thirty times smaller from here!",
+    "calm"
+   ],
+   "PL": [
+    "The Sun is so dim I do not need glasses!",
+    "cool"
+   ],
+   "SU": [
+    "Hey, I am the one supplying all the light!",
+    "happy"
+   ]
+  }
+ },
+ "planets_at_a_tailgate_pa": {
+  "title": "PLANETS AT A TAILGATE PARTY",
+  "scene": "volcano",
+  "name": "Tailgate Party",
+  "lines": {
+   "IO": [
+    "I am bringing volcanic eruptions to this tailgate!",
+    "happy"
+   ],
+   "MA": [
+    "Olympus Mons is the ultimate giant volcano grill!",
+    "cool"
+   ],
+   "SA": [
+    "My icy rings can keep all drinks freezing cold!",
+    "shiver"
+   ],
+   "JU": [
+    "My Great Red Spot storm has raged for centuries!",
+    "cool"
+   ],
+   "VE": [
+    "It is nine hundred degrees! Perfect for cooking!",
+    "happy"
+   ],
+   "EA": [
+    "I brought oxygen and liquid water for everyone!",
+    "love"
+   ],
+   "TI": [
+    "I brought liquid methane fuel for the grill!",
+    "cool"
+   ],
+   "EN": [
+    "Water geysers spraying everywhere for cooler splash!",
+    "happy"
+   ]
+  }
+ },
+ "water_park": {
+  "title": "PLANETS AT A WATER PARK",
+  "scene": "ice",
+  "name": "Water Park",
+  "lines": {
+   "EN": [
+    "My south pole geysers shoot water into space!",
+    "happy"
+   ],
+   "EU": [
+    "My subsurface ocean has double Earth's water!",
+    "cool"
+   ],
+   "ME": [
+    "I have zero liquid water, just baked rock!",
+    "angry"
+   ],
+   "TI": [
+    "I brought liquid methane lakes, can I swim?",
+    "calm"
+   ],
+   "EA": [
+    "Seventy-one percent of my surface is splash zone!",
+    "happy"
+   ],
+   "JU": [
+    "I have ocean moons, but no dry land!",
+    "shock"
+   ],
+   "SA": [
+    "My rings are mostly pure water ice cubes!",
+    "love"
+   ],
+   "MA": [
+    "My ancient rivers dried up three billion years ago!",
+    "cry"
+   ]
+  }
+ },
+ "graduation_ceremony": {
+  "title": "PLANETS AT A GRADUATION CEREMONY",
+  "scene": "nebula",
+  "name": "Graduation",
+  "lines": {
+   "EA": [
+    "Four point five billion years later, I host life!",
+    "love"
+   ],
+   "NE": [
+    "One orbit took me one hundred sixty-five years!",
+    "cry"
+   ],
+   "GA": [
+    "I graduated bigger than the actual planet Mercury!",
+    "happy"
+   ],
+   "PL": [
+    "Do dwarf planets get a regular diploma, too?",
+    "calm"
+   ],
+   "JU": [
+    "I protected everyone by deflecting incoming comets!",
+    "cool"
+   ],
+   "MA": [
+    "My rover robots are taking all my graduation photos!",
+    "happy"
+   ]
+  }
+ },
+ "in_an_elevator": {
+  "title": "PLANETS IN AN ELEVATOR",
+  "scene": "space",
+  "name": "Elevator",
+  "lines": {
+   "SA": [
+    "My rings span twenty times Earth's diameter!",
+    "cool"
+   ],
+   "PB": [
+    "Going down! I spiral closer six feet every century!",
+    "shock"
+   ],
+   "ME": [
+    "It drops from four hundred to minus one-eighty!",
+    "shiver"
+   ],
+   "EA": [
+    "Hold the door, eight billion people need this ride!",
+    "calm"
+   ],
+   "NE": [
+    "Press the bottom floor, I am thirty AU out!",
+    "cool"
+   ],
+   "UR": [
+    "Why am I lying sideways on the elevator floor?",
+    "calm"
+   ]
+  }
+ },
+ "musical_chairs": {
+  "title": "PLANETS PLAYING MUSICAL CHAIRS",
+  "scene": "space",
+  "name": "Musical Chairs",
+  "lines": {
+   "VE": [
+    "I spun backwards and missed my chair completely!",
+    "angry"
+   ],
+   "JU": [
+    "Ten hour rotation, I sit down the fastest!",
+    "happy"
+   ],
+   "NE": [
+    "I take one hundred sixty-five years to walk around!",
+    "cry"
+   ],
+   "ER": [
+    "I am way out in the Kuiper belt, wait!",
+    "shiver"
+   ],
+   "SA": [
+    "My rings bumped all the chairs out of bounds!",
+    "calm"
+   ],
+   "MO": [
+    "I am tidally locked, facing the exact same chair!",
+    "cool"
+   ],
+   "EA": [
+    "One full lap takes three hundred sixty-five days!",
+    "calm"
+   ]
+  }
+ },
+ "setting_an_alarm_clock": {
+  "title": "PLANETS SETTING AN ALARM CLOCK",
+  "scene": "eclipse",
+  "name": "Alarm Clock",
+  "lines": {
+   "VE": [
+    "Set alarm! My day is longer than my year!",
+    "sleepy"
+   ],
+   "JU": [
+    "My alarm rings every ten hours, nap time over!",
+    "shock"
+   ],
+   "UR": [
+    "Each pole gets forty-two years of total darkness!",
+    "sleepy"
+   ],
+   "EA": [
+    "Twenty-four hours exactly, perfect time to wake up!",
+    "happy"
+   ],
+   "TI": [
+    "My day lasts sixteen Earth days, wake me never!",
+    "calm"
+   ],
+   "MO": [
+    "Two weeks of daylight followed by two weeks night!",
+    "calm"
+   ]
+  }
+ },
+ "visiting_a_farm": {
+  "title": "PLANETS VISITING A FARM",
+  "scene": "sunlit",
+  "name": "Visiting Farm",
+  "lines": {
+   "EA": [
+    "My rich soil feeds eight billion hungry people daily!",
+    "happy"
+   ],
+   "MA": [
+    "My soil is toxic perchlorates and rusty red dust!",
+    "cry"
+   ],
+   "TI": [
+    "Can crops drink liquid methane instead of fresh water?",
+    "shock"
+   ],
+   "CE": [
+    "I contain a third of the asteroid belt's mass!",
+    "cool"
+   ],
+   "EN": [
+    "I can spray organic molecules to fertilize the soil!",
+    "happy"
+   ]
+  }
+ },
+ "making_a_wish": {
+  "title": "PLANETS MAKING A WISH",
+  "scene": "nebula",
+  "name": "Making a Wish",
+  "lines": {
+   "EA": [
+    "I wish on meteoroids burning up in my mesosphere!",
+    "love"
+   ],
+   "MO": [
+    "I wish for an atmosphere so footprints blow away!",
+    "cry"
+   ],
+   "JU": [
+    "I wished for moons and received ninety-five of them!",
+    "happy"
+   ],
+   "SA": [
+    "I wish my icy rings never lose their shine!",
+    "love"
+   ],
+   "ME": [
+    "I wish for a sweater during minus one-eighty nights!",
+    "shiver"
+   ],
+   "MA": [
+    "I wish my frozen ice caps melted into oceans!",
+    "calm"
+   ],
+   "PL": [
+    "I wish the IAU would vote one more time!",
+    "angry"
+   ]
+  }
+ },
+ "shopping_for_sunglasses": {
+  "title": "PLANETS SHOPPING FOR SUNGLASSES",
+  "scene": "sunlit",
+  "name": "Sunglasses",
+  "lines": {
+   "ME": [
+    "The Sun looks three times bigger from my sky!",
+    "shock"
+   ],
+   "SU": [
+    "I emit three hundred eighty septillion watts of power!",
+    "cool"
+   ],
+   "PL": [
+    "Sunlight here feels faint, like Earth's dim twilight!",
+    "sleepy"
+   ],
+   "UR": [
+    "The Sun is just a bright dot out here!",
+    "calm"
+   ],
+   "JU": [
+    "Sunlight is twenty-five times dimmer out at my orbit!",
+    "cool"
+   ]
+  }
+ },
+ "hiring_a_babysitter": {
+  "title": "PLANETS HIRING A BABYSITTER",
+  "scene": "rings",
+  "name": "Babysitter",
+  "lines": {
+   "JU": [
+    "My moon Io throws lava tantrums every few days!",
+    "angry"
+   ],
+   "EA": [
+    "Just one Moon, but it controls my ocean tides!",
+    "love"
+   ],
+   "VE": [
+    "I also have zero moons! Pure quiet adult time!",
+    "happy"
+   ],
+   "MA": [
+    "Phobos orbits three times daily, watch him closely!",
+    "calm"
+   ],
+   "PL": [
+    "Charon is half my size, we orbit each other!",
+    "love"
+   ]
+  }
+ },
+ "baggage_claim": {
+  "title": "PLANETS AT AIRPORT BAGGAGE CLAIM",
+  "scene": "space",
+  "name": "Baggage Claim",
+  "lines": {
+   "EA": [
+    "I brought twenty-one percent oxygen, handle with care!",
+    "calm"
+   ],
+   "SA": [
+    "My luggage is millions of icy ring pebbles!",
+    "happy"
+   ],
+   "TI": [
+    "I packed orange smog and liquid methane raincoats!",
+    "cool"
+   ],
+   "NE": [
+    "My supersonic winds blew my bags far away!",
+    "shiver"
+   ],
+   "PL": [
+    "My baggage tag still says ninth planet, guys!",
+    "cry"
+   ],
+   "ER": [
+    "Lost luggage? I've been stranded three times further!",
+    "shock"
+   ]
+  }
+ },
+ "doctors_checkup": {
+  "title": "PLANETS AT A DOCTOR'S CHECKUP",
+  "scene": "sunlit",
+  "name": "Doctor Checkup",
+  "lines": {
+   "SU": [
+    "Doctor, my core fever is twenty-seven million degrees!",
+    "shock"
+   ],
+   "ME": [
+    "My blood pressure swings six hundred degrees daily!",
+    "shiver"
+   ],
+   "VE": [
+    "My carbon dioxide levels are ninety-six percent!",
+    "angry"
+   ],
+   "MA": [
+    "My iron oxide gives me this rusty rash!",
+    "calm"
+   ],
+   "JU": [
+    "My giant red spot shrunk over centuries, help!",
+    "cry"
+   ],
+   "PB": [
+    "I'm slowly spiraling into Mars, cure me!",
+    "shiver"
+   ],
+   "IO": [
+    "My four hundred volcanoes keep popping non-stop!",
+    "angry"
+   ]
+  }
+ },
+ "spelling_bee": {
+  "title": "PLANETS ENTERING A SPELLING BEE",
+  "scene": "nebula",
+  "name": "Spelling Bee",
+  "lines": {
+   "ME": [
+    "M-E-R-C-U-R-Y, fastest planet around the Sun!",
+    "cool"
+   ],
+   "MO": [
+    "Spell 'regolith'! It covers my entire gray surface!",
+    "calm"
+   ],
+   "JU": [
+    "Spell 'hydrogen'! I am ninety percent pure gas!",
+    "happy"
+   ],
+   "CE": [
+    "Spell 'asteroid'! I hold one third the belt!",
+    "happy"
+   ],
+   "GA": [
+    "Spell 'Ganymede'! I'm bigger than Mercury, remember!",
+    "cool"
+   ],
+   "EN": [
+    "Spell 'cryovolcano'! I shoot clean ice into space!",
+    "happy"
+   ],
+   "NE": [
+    "Spell 'methane'! It absorbs red and looks blue!",
+    "calm"
+   ],
+   "PL": [
+    "Spell 'dwarf'! Wait, do not spell that!",
+    "angry"
+   ]
+  }
+ },
+ "babysitter": {
+  "title": "PLANETS HIRING A BABYSITTER",
+  "scene": "rings",
+  "name": "Hiring Babysitter",
+  "lines": {
+   "EA": [
+    "Watch my Moon, it drifts an inch away!",
+    "calm"
+   ],
+   "MA": [
+    "Watch two unruly potatoes, Phobos and Deimos!",
+    "cool"
+   ],
+   "JU": [
+    "I have ninety-five moons, good luck counting them!",
+    "shock"
+   ],
+   "SA": [
+    "One hundred forty-six moons need bedtime stories now!",
+    "shock"
+   ],
+   "NE": [
+    "Watch Triton, he orbits backwards all by himself!",
+    "cool"
+   ],
+   "PL": [
+    "Charon and I dance face-to-face all day!",
+    "love"
+   ],
+   "IO": [
+    "Jupiter keeps tugging me into constant tantrums!",
+    "angry"
+   ]
+  }
+ },
+ "art_class": {
+  "title": "PLANETS AT AN ART CLASS",
+  "scene": "aurora",
+  "name": "Art Class",
+  "lines": {
+   "SU": [
+    "I paint bright loops of glowing solar plasma!",
+    "happy"
+   ],
+   "EA": [
+    "I mix green auroras with oxygen and nitrogen!",
+    "happy"
+   ],
+   "MA": [
+    "I only work in shades of iron rust!",
+    "calm"
+   ],
+   "JU": [
+    "Swirling cloud stripes take ten hours per lap!",
+    "cool"
+   ],
+   "SA": [
+    "I sculpted rings of billion shiny ice crystals!",
+    "love"
+   ],
+   "EU": [
+    "I draw brown cracked lines across smooth ice!",
+    "calm"
+   ]
+  }
+ },
+ "graduation": {
+  "title": "PLANETS AT A GRADUATION CEREMONY",
+  "scene": "space",
+  "name": "Graduation",
+  "lines": {
+   "SU": [
+    "Class of four point six billion years, congratulations!",
+    "happy"
+   ],
+   "ME": [
+    "Graduated fastest! Eighty-eight days for one full loop!",
+    "cool"
+   ],
+   "VE": [
+    "I got voted hottest, melting lead at graduation!",
+    "shock"
+   ],
+   "EA": [
+    "I majored in biology, home to all life!",
+    "happy"
+   ],
+   "PL": [
+    "They demoted my diploma in two thousand six!",
+    "cry"
+   ],
+   "PB": [
+    "I might graduate into Mars in fifty million years!",
+    "sleepy"
+   ]
+  }
+ },
+ "calling_911": {
+  "title": "PLANETS CALLING 911",
+  "scene": "volcano",
+  "name": "Calling 911",
+  "lines": {
+   "VE": [
+    "Help, my runaway greenhouse effect won't cool down!",
+    "angry"
+   ],
+   "MA": [
+    "A global dust storm stole all my sunlight!",
+    "shock"
+   ],
+   "JU": [
+    "Help, rogue comets keep crashing into my clouds!",
+    "shock"
+   ],
+   "SA": [
+    "My rings are draining into me like rain!",
+    "cry"
+   ],
+   "UR": [
+    "Somebody knocked me sideways four billion years ago!",
+    "shock"
+   ],
+   "NE": [
+    "My dark spot disappeared without leaving a clue!",
+    "shock"
+   ],
+   "IO": [
+    "Tidal friction is melting my mantle from inside!",
+    "angry"
+   ],
+   "EN": [
+    "Water jets are spraying two hundred miles high!",
+    "shock"
+   ]
+  }
+ },
+ "rock_band": {
+  "title": "PLANETS FORMING A ROCK BAND",
+  "scene": "nebula",
+  "name": "Rock Band",
+  "lines": {
+   "ME": [
+    "I bring heavy metal, seventy percent iron core!",
+    "cool"
+   ],
+   "VE": [
+    "My sulfuric acid shredding melts every amplifier!",
+    "angry"
+   ],
+   "EA": [
+    "My molten core vibrates with deep seismic hums!",
+    "calm"
+   ],
+   "SA": [
+    "My rings make the ultimate shimmering cymbal set!",
+    "happy"
+   ],
+   "UR": [
+    "I play sideways on a ninety-eight degree axis!",
+    "cool"
+   ],
+   "NE": [
+    "My supersonic winds blow the speakers away!",
+    "shock"
+   ],
+   "IO": [
+    "My four hundred volcanoes bring real pyro effects!",
+    "cool"
+   ]
+  }
+ },
+ "flat_tire": {
+  "title": "PLANETS CHANGING A FLAT TIRE",
+  "scene": "belt",
+  "name": "Flat Tire",
+  "lines": {
+   "ME": [
+    "No spare tires, solar wind blasted them away!",
+    "cry"
+   ],
+   "EA": [
+    "My tectonic plates keep shifting the jack around!",
+    "shock"
+   ],
+   "JU": [
+    "No solid surface to even place the jack!",
+    "cry"
+   ],
+   "SA": [
+    "Can I patch it with flattened ring ice?",
+    "calm"
+   ],
+   "CE": [
+    "Careful, low gravity will launch that wrench away!",
+    "shock"
+   ],
+   "PL": [
+    "Frozen nitrogen ice makes a very slippery driveway!",
+    "shiver"
+   ],
+   "PB": [
+    "I orbit so close I don't need wheels!",
+    "cool"
+   ]
+  }
  }
 }
