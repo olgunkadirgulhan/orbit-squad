@@ -6542,6 +6542,23 @@
       "kurgu": "crown",
       "seed": 234766,
       "winner": 2
+    },
+    {
+      "id": "1Oljdn-TEbg",
+      "date": "2026-12-14 16:55",
+      "kind": "short",
+      "title": "Solar System Facts: Shopping For Shoes 🚀",
+      "privacy": "public",
+      "situation": "shopping_for_shoes",
+      "countries": [
+        "MA",
+        "ME",
+        "PL",
+        "SA"
+      ],
+      "scene": "space",
+      "kurgu": "classic",
+      "seed": 86380
     }
   ]
 }
