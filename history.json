@@ -6577,6 +6577,23 @@
       "scene": "rings",
       "kurgu": "five",
       "seed": 364386
+    },
+    {
+      "id": "VWj4AxwukkQ",
+      "date": "2026-12-14 21:07",
+      "kind": "short",
+      "title": "POV: Planets In The Kitchen 😂 #space",
+      "privacy": "public",
+      "situation": "planets_in_the_kitchen",
+      "countries": [
+        "SU",
+        "MA",
+        "GA",
+        "IO"
+      ],
+      "scene": "aurora",
+      "kurgu": "classic",
+      "seed": 727786
     }
   ]
 }
