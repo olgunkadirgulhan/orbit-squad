@@ -6611,6 +6611,24 @@
       "scene": "volcano",
       "kurgu": "classic",
       "seed": 142289
+    },
+    {
+      "id": "I2g5jLPaWPU",
+      "date": "2026-12-15 18:55",
+      "kind": "short",
+      "title": "Planets Ordering Ice Cream: Who Wins? 👑 #planets",
+      "privacy": "public",
+      "situation": "ordering_ice_cream",
+      "countries": [
+        "EN",
+        "ME",
+        "JU",
+        "TI"
+      ],
+      "scene": "sunlit",
+      "kurgu": "crown",
+      "seed": 81095,
+      "winner": 1
     }
   ]
 }
