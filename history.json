@@ -6594,6 +6594,23 @@
       "scene": "aurora",
       "kurgu": "classic",
       "seed": 727786
+    },
+    {
+      "id": "d2hGorzm7gk",
+      "date": "2026-12-15 16:55",
+      "kind": "short",
+      "title": "POV: Planets At A Barbecue 😂 #space",
+      "privacy": "public",
+      "situation": "planets_at_a_barbecue",
+      "countries": [
+        "IO",
+        "EA",
+        "EN",
+        "VE"
+      ],
+      "scene": "volcano",
+      "kurgu": "classic",
+      "seed": 142289
     }
   ]
 }
