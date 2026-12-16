@@ -6647,6 +6647,135 @@
       "scene": "belt",
       "kurgu": "five",
       "seed": 614244
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode",
+      "title": "The Planets Explain: Monday, Light, Bus Stop & More 🪐 (Ep. 28)",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "monday",
+      "countries": [
+        "JU",
+        "UR",
+        "VE",
+        "EA"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "lights",
+      "countries": [
+        "JU",
+        "VE",
+        "SU",
+        "SA"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "planets_at_the_bus_stop",
+      "countries": [
+        "NE",
+        "VE",
+        "ME",
+        "JU"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "storm",
+      "countries": [
+        "MA",
+        "SA",
+        "NE",
+        "UR"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "planets_at_the_amusement",
+      "countries": [
+        "EA",
+        "ME",
+        "UR",
+        "PB"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "daylength",
+      "countries": [
+        "PL",
+        "VE",
+        "TI",
+        "MA"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "planets_in_the_kitchen",
+      "countries": [
+        "PL",
+        "EA",
+        "MA",
+        "UR"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "planets_getting_a_massag",
+      "countries": [
+        "UR",
+        "VE",
+        "NE",
+        "EA"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "mountains",
+      "countries": [
+        "EA",
+        "MA",
+        "VE",
+        "SA"
+      ]
+    },
+    {
+      "id": "ct3xPOu2T98",
+      "date": "2026-12-16 08:24",
+      "kind": "episode-part",
+      "situation": "jump",
+      "countries": [
+        "EA",
+        "PL",
+        "EU",
+        "MA"
+      ]
     }
   ]
 }
