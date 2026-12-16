@@ -9,6 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import orbit as balls  # noqa: E402
+import story  # noqa: E402
 
 HISTORY = HERE / 'history.json'
 # en çok aranan/izlenen gök cisimleri daha sık (2026-10-13 trend: solarballs medyan 237K, "what if earth" 189K)
@@ -116,19 +117,33 @@ def social(mp4, title, vid):
                                    encoding='utf-8')
 
 
+def story_metadata(s):
+    """2026-12-16 hikâye modu (story.py + stories.py): tek "olsa ne olurdu" sorusu."""
+    names = [balls.NAMES[c].title() for c in story.countries(s)]
+    desc = (s['q'].capitalize() + '\n\n' + ' '.join(b['say'] for b in s['beats'][:-1]) + f"\n\n{s['beats'][-1]['say']} Comment below 👇\n\n"
+            'Numbers are rounded and based on NASA planetary data. One space question every day 🪐\n\n#shorts #space #planets')
+    return f"{s['title']} #space"[:100], desc, ['space', 'planets', 'solar system', 'space facts', 'what if', 'astronomy', 'animation', 'shorts'] + s['tags'] + [n.lower() for n in names]
+
+
 def main():
     no_upload = '--no-upload' in sys.argv
     hist = load(); rnd = random.Random()
-    plan = pick_plan(hist, rnd)
-    if plan is None:
-        print('Sesli yeni plan kalmadı → bu slot atlandı (yeni ses klipleri gerekiyor)'); return
-    title, desc, tags = metadata(plan, hist, rnd)
-    if title is None:
-        print(f"'{plan['situation']}' başlığı zaten kullanılmış → slot atlandı"); return
+    sid = sys.argv[sys.argv.index('--story') + 1] if '--story' in sys.argv else ''
+    st = story.by_id(sid) if sid else (None if '--classic' in sys.argv else story.next_story(hist))
+    if st:   # önce sıradaki hikâye; hepsi bitince eski format devam eder
+        plan = dict(situation=f"story:{st['id']}", countries=story.countries(st), scene=st['beats'][0]['bg'], kurgu='story', seed=rnd.randrange(10 ** 6))
+        title, desc, tags = story_metadata(st)
+    else:
+        plan = pick_plan(hist, rnd)
+        if plan is None:
+            print('Sesli yeni plan kalmadı → bu slot atlandı (yeni ses klipleri gerekiyor)'); return
+        title, desc, tags = metadata(plan, hist, rnd)
+        if title is None:
+            print(f"'{plan['situation']}' başlığı zaten kullanılmış → slot atlandı"); return
     key = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
     print(f'plan: {plan}\ntitle: {title}', flush=True)
     out = HERE / 'output' / key
-    mp4 = balls.render_video(plan, str(out))
+    mp4 = story.render(st, plan['seed'], out, '--fake-voice' in sys.argv) if st else balls.render_video(plan, str(out))
     (out / 'meta.json').write_text(json.dumps(dict(plan=plan, title=title, description=desc, tags=tags), indent=2))
     if no_upload:
         print('render ok (yükleme yok):', mp4); return
