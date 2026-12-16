@@ -6776,6 +6776,24 @@
         "EU",
         "MA"
       ]
+    },
+    {
+      "id": "3AphcLsZKQk",
+      "date": "2026-12-16 16:55",
+      "kind": "short",
+      "title": "Planets Doing Yoga: 5 Space Facts 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_doing_yoga",
+      "countries": [
+        "MA",
+        "UR",
+        "GA",
+        "VE",
+        "MO"
+      ],
+      "scene": "eclipse",
+      "kurgu": "five",
+      "seed": 122902
     }
   ]
 }
