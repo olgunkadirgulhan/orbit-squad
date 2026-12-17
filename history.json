@@ -6794,6 +6794,20 @@
       "scene": "eclipse",
       "kurgu": "five",
       "seed": 122902
+    },
+    {
+      "id": "uz5QLrdwdX8",
+      "date": "2026-12-17 18:44",
+      "kind": "short",
+      "title": "What If You Fell Into Jupiter? 🪐 #space",
+      "privacy": "public",
+      "situation": "story:fall_jupiter",
+      "countries": [
+        "JU"
+      ],
+      "scene": "nebula",
+      "kurgu": "story",
+      "seed": 431517
     }
   ]
 }
