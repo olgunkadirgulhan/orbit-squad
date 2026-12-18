@@ -6808,6 +6808,21 @@
       "scene": "nebula",
       "kurgu": "story",
       "seed": 431517
+    },
+    {
+      "id": "Bl2d29OKWO4",
+      "date": "2026-12-18 18:55",
+      "kind": "short",
+      "title": "What If the Sun Disappeared Right Now? ☀️ #space",
+      "privacy": "public",
+      "situation": "story:sun_gone",
+      "countries": [
+        "SU",
+        "EA"
+      ],
+      "scene": "sunlit",
+      "kurgu": "story",
+      "seed": 830618
     }
   ]
 }
