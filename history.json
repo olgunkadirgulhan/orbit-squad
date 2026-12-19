@@ -6823,6 +6823,21 @@
       "scene": "sunlit",
       "kurgu": "story",
       "seed": 830618
+    },
+    {
+      "id": "Spmvl0jRBno",
+      "date": "2026-12-19 18:56",
+      "kind": "short",
+      "title": "How Long Could You Survive in Space Without a Suit? 🚀 #space",
+      "privacy": "public",
+      "situation": "story:no_suit",
+      "countries": [
+        "EA",
+        "MO"
+      ],
+      "scene": "space",
+      "kurgu": "story",
+      "seed": 643118
     }
   ]
 }
