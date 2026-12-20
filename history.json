@@ -6838,6 +6838,22 @@
       "scene": "space",
       "kurgu": "story",
       "seed": 643118
+    },
+    {
+      "id": "hCkdte_o8cA",
+      "date": "2026-12-20 18:55",
+      "kind": "short",
+      "title": "On This Planet, a Day Is Longer Than a Year 🤯 #space",
+      "privacy": "public",
+      "situation": "story:venus_day",
+      "countries": [
+        "VE",
+        "SU",
+        "EA"
+      ],
+      "scene": "sunlit",
+      "kurgu": "story",
+      "seed": 200924
     }
   ]
 }
