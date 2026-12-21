@@ -5550,5 +5550,125 @@
     "happy"
    ]
   }
+ },
+ "gas_station": {
+  "title": "PLANETS AT A GAS STATION",
+  "scene": "space",
+  "name": "Gas Station",
+  "lines": {
+   "SU": [
+    "I fuse six hundred million tons of hydrogen second!",
+    "shock"
+   ],
+   "ME": [
+    "I have almost no atmosphere to pump at all!",
+    "cry"
+   ],
+   "VE": [
+    "My thick carbon dioxide air squashes anything here!",
+    "angry"
+   ],
+   "JU": [
+    "I am ninety percent hydrogen, fill me up!",
+    "happy"
+   ],
+   "SA": [
+    "My moon Titan has lakes of liquid methane!",
+    "cool"
+   ],
+   "UR": [
+    "My clouds smell like rotten eggs. Don't pump!",
+    "shock"
+   ],
+   "NE": [
+    "Methane in my clouds makes me look vibrant blue!",
+    "cool"
+   ],
+   "TI": [
+    "Need fuel? I have oceans of liquid natural gas!",
+    "happy"
+   ]
+  }
+ },
+ "setting_thermostat": {
+  "title": "PLANETS SETTING THEIR THERMOSTAT",
+  "scene": "sunlit",
+  "name": "Thermostat",
+  "lines": {
+   "SU": [
+    "Twenty-seven million degrees in my core, baby!",
+    "cool"
+   ],
+   "ME": [
+    "Day is eight hundred, night is minus two ninety!",
+    "shock"
+   ],
+   "MA": [
+    "Minus eighty degrees average? I need a cozy blanket!",
+    "shiver"
+   ],
+   "UR": [
+    "Set it to minus three hundred seventy degrees, please.",
+    "shiver"
+   ],
+   "PL": [
+    "Minus four hundred? Perfect for my solid nitrogen ice!",
+    "sleepy"
+   ]
+  }
+ },
+ "bank_account": {
+  "title": "PLANETS OPENING A BANK ACCOUNT",
+  "scene": "belt",
+  "name": "Bank Account",
+  "lines": {
+   "ME": [
+    "My iron core takes up eighty percent of me!",
+    "calm"
+   ],
+   "JU": [
+    "I hold more mass than all other planets combined!",
+    "cool"
+   ],
+   "SA": [
+    "Deposit icy rings? They lose mass every single minute!",
+    "shock"
+   ],
+   "CE": [
+    "I hold one-third of the asteroid belt's entire mass!",
+    "happy"
+   ],
+   "PL": [
+    "They downgraded my account from major planet to dwarf!",
+    "cry"
+   ]
+  }
+ },
+ "renting_storage": {
+  "title": "PLANETS RENTING A STORAGE UNIT",
+  "scene": "ice",
+  "name": "Storage Unit",
+  "lines": {
+   "ME": [
+    "A tiny locker works, I am barely moon-sized!",
+    "calm"
+   ],
+   "MA": [
+    "Storing massive dust storms that cover my whole globe!",
+    "shock"
+   ],
+   "JU": [
+    "I need space! Thirteen hundred Earths fit inside me!",
+    "shock"
+   ],
+   "GA": [
+    "Store my magnetic field, only moon that has one!",
+    "cool"
+   ],
+   "ER": [
+    "I store ancient methane ice out past Kuiper belt!",
+    "shiver"
+   ]
+  }
  }
 }

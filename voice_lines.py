@@ -1444,6 +1444,10 @@ LINES = {
   "planets_at_press_confere": [
    "I spin backwards and my day outlasts my year!",
    "calm"
+  ],
+  "gas_station": [
+   "My thick carbon dioxide air squashes anything here!",
+   "angry"
   ]
  },
  "JU": {
@@ -2210,6 +2214,18 @@ LINES = {
   "planets_ordering_breakfa": [
    "I will take a giant spinning red pancake storm!",
    "cool"
+  ],
+  "gas_station": [
+   "I am ninety percent hydrogen, fill me up!",
+   "happy"
+  ],
+  "bank_account": [
+   "I hold more mass than all other planets combined!",
+   "cool"
+  ],
+  "renting_storage": [
+   "I need space! Thirteen hundred Earths fit inside me!",
+   "shock"
   ]
  },
  "MA": {
@@ -2888,6 +2904,14 @@ LINES = {
   "planets_at_drive_thru": [
    "Deliver to Jezero Crater, my rover is waiting.",
    "shock"
+  ],
+  "setting_thermostat": [
+   "Minus eighty degrees average? I need a cozy blanket!",
+   "shiver"
+  ],
+  "renting_storage": [
+   "Storing massive dust storms that cover my whole globe!",
+   "shock"
   ]
  },
  "ME": {
@@ -3422,6 +3446,22 @@ LINES = {
   "planets_at_press_confere": [
    "I am shrinking as my giant core cools down!",
    "cry"
+  ],
+  "gas_station": [
+   "I have almost no atmosphere to pump at all!",
+   "cry"
+  ],
+  "setting_thermostat": [
+   "Day is eight hundred, night is minus two ninety!",
+   "shock"
+  ],
+  "bank_account": [
+   "My iron core takes up eighty percent of me!",
+   "calm"
+  ],
+  "renting_storage": [
+   "A tiny locker works, I am barely moon-sized!",
+   "calm"
   ]
  },
  "SA": {
@@ -4036,6 +4076,14 @@ LINES = {
   "planets_at_press_confere": [
    "The rumors are true, my rings are slowly draining!",
    "shock"
+  ],
+  "gas_station": [
+   "My moon Titan has lakes of liquid methane!",
+   "cool"
+  ],
+  "bank_account": [
+   "Deposit icy rings? They lose mass every single minute!",
+   "shock"
   ]
  },
  "UR": {
@@ -4470,6 +4518,14 @@ LINES = {
   "planets_at_drive_thru": [
    "I pull in sideways tilted ninety-eight weird degrees!",
    "cool"
+  ],
+  "gas_station": [
+   "My clouds smell like rotten eggs. Don't pump!",
+   "shock"
+  ],
+  "setting_thermostat": [
+   "Set it to minus three hundred seventy degrees, please.",
+   "shiver"
   ]
  },
  "NE": {
@@ -4948,6 +5004,10 @@ LINES = {
   "planets_at_press_confere": [
    "I was calculated with math before telescopes found me!",
    "cool"
+  ],
+  "gas_station": [
+   "Methane in my clouds makes me look vibrant blue!",
+   "cool"
   ]
  },
  "PL": {
@@ -5418,6 +5478,14 @@ LINES = {
   "planets_at_press_confere": [
    "No comment on the dwarf planet status debate!",
    "angry"
+  ],
+  "setting_thermostat": [
+   "Minus four hundred? Perfect for my solid nitrogen ice!",
+   "sleepy"
+  ],
+  "bank_account": [
+   "They downgraded my account from major planet to dwarf!",
+   "cry"
   ]
  },
  "MO": {
@@ -6026,6 +6094,10 @@ LINES = {
   "planets_ordering_breakfa": [
    "Pour a tall glass of cold liquid methane!",
    "sleepy"
+  ],
+  "gas_station": [
+   "Need fuel? I have oceans of liquid natural gas!",
+   "happy"
   ]
  },
  "EU": {
@@ -6596,6 +6668,10 @@ LINES = {
   "planets_playing_soccer": [
    "I am the largest ball in the asteroid belt.",
    "happy"
+  ],
+  "bank_account": [
+   "I hold one-third of the asteroid belt's entire mass!",
+   "happy"
   ]
  },
  "SU": {
@@ -6898,6 +6974,14 @@ LINES = {
   "planets_at_press_confere": [
    "I hold ninety-nine point eight percent of system mass!",
    "happy"
+  ],
+  "gas_station": [
+   "I fuse six hundred million tons of hydrogen second!",
+   "shock"
+  ],
+  "setting_thermostat": [
+   "Twenty-seven million degrees in my core, baby!",
+   "cool"
   ]
  },
  "ER": {
@@ -6988,6 +7072,10 @@ LINES = {
   "baggage_claim": [
    "Lost luggage? I've been stranded three times further!",
    "shock"
+  ],
+  "renting_storage": [
+   "I store ancient methane ice out past Kuiper belt!",
+   "shiver"
   ]
  },
  "GA": {
@@ -7081,6 +7169,10 @@ LINES = {
   ],
   "planets_at_a_trampoline_": [
    "I am larger than Mercury, but low gravity rules!",
+   "cool"
+  ],
+  "renting_storage": [
+   "Store my magnetic field, only moon that has one!",
    "cool"
   ]
  },
