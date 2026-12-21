@@ -6854,6 +6854,21 @@
       "scene": "sunlit",
       "kurgu": "story",
       "seed": 200924
+    },
+    {
+      "id": "NwWF_F8y9bg",
+      "date": "2026-12-21 18:55",
+      "kind": "short",
+      "title": "What If Earth Suddenly Stopped Spinning? 🌍 #space",
+      "privacy": "public",
+      "situation": "story:earth_stops",
+      "countries": [
+        "EA",
+        "MO"
+      ],
+      "scene": "space",
+      "kurgu": "story",
+      "seed": 918249
     }
   ]
 }
