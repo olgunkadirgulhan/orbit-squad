@@ -6884,6 +6884,21 @@
       "scene": "rings",
       "kurgu": "story",
       "seed": 95931
+    },
+    {
+      "id": "EbGrPJWLErw",
+      "date": "2026-12-23 18:56",
+      "kind": "short",
+      "title": "The Moon Is Slowly Leaving Earth 🌙 #space",
+      "privacy": "public",
+      "situation": "story:moon_leaving",
+      "countries": [
+        "EA",
+        "MO"
+      ],
+      "scene": "space",
+      "kurgu": "story",
+      "seed": 386869
     }
   ]
 }
