@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import orbit as balls  # noqa: E402
 import story  # noqa: E402
+from studio3d import show  # noqa: E402
 
 HISTORY = HERE / 'history.json'
 # en çok aranan/izlenen gök cisimleri daha sık (2026-10-13 trend: solarballs medyan 237K, "what if earth" 189K)
@@ -143,7 +144,9 @@ def main():
     key = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
     print(f'plan: {plan}\ntitle: {title}', flush=True)
     out = HERE / 'output' / key
-    mp4 = story.render(st, plan['seed'], out, '--fake-voice' in sys.argv) if st else balls.render_video(plan, str(out))
+    n = len(hist['videos'])
+    mp4 = ((show.story(st, plan['seed'], out, balls, story.emoji, n) or story.render(st, plan['seed'], out, '--fake-voice' in sys.argv)) if st
+           else (show.classic(plan, out, balls, n) or balls.render_video(plan, str(out))))
     (out / 'meta.json').write_text(json.dumps(dict(plan=plan, title=title, description=desc, tags=tags), indent=2))
     if no_upload:
         print('render ok (yükleme yok):', mp4); return
