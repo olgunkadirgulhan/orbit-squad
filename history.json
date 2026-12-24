@@ -6899,6 +6899,21 @@
       "scene": "space",
       "kurgu": "story",
       "seed": 386869
+    },
+    {
+      "id": "jjuwxNtgXsQ",
+      "date": "2026-12-24 18:56",
+      "kind": "short",
+      "title": "This Planet Would Float in Your Bathtub 🛁 #space",
+      "privacy": "public",
+      "situation": "story:saturn_float",
+      "countries": [
+        "SA",
+        "EA"
+      ],
+      "scene": "rings",
+      "kurgu": "story",
+      "seed": 882791
     }
   ]
 }
