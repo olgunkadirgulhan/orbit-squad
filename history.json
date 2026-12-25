@@ -6914,6 +6914,21 @@
       "scene": "rings",
       "kurgu": "story",
       "seed": 882791
+    },
+    {
+      "id": "yhbkBppo-AE",
+      "date": "2026-12-25 18:55",
+      "kind": "short",
+      "title": "Climbing the Biggest Volcano in the Solar System 🌋 #space",
+      "privacy": "public",
+      "situation": "story:mars_jump",
+      "countries": [
+        "MA",
+        "EA"
+      ],
+      "scene": "volcano",
+      "kurgu": "story",
+      "seed": 805098
     }
   ]
 }
