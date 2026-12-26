@@ -6929,6 +6929,21 @@
       "scene": "volcano",
       "kurgu": "story",
       "seed": 805098
+    },
+    {
+      "id": "xxK6BhrRgNE",
+      "date": "2026-12-26 18:56",
+      "kind": "short",
+      "title": "The Planet Where Night Lasts 42 Years 🌑 #space",
+      "privacy": "public",
+      "situation": "story:uranus_night",
+      "countries": [
+        "UR",
+        "SU"
+      ],
+      "scene": "eclipse",
+      "kurgu": "story",
+      "seed": 178364
     }
   ]
 }
