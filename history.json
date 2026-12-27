@@ -6944,6 +6944,22 @@
       "scene": "eclipse",
       "kurgu": "story",
       "seed": 178364
+    },
+    {
+      "id": "Qs0szJKuIV0",
+      "date": "2026-12-27 18:39",
+      "kind": "short",
+      "title": "The Fastest Winds in the Solar System 🌪️ #space",
+      "privacy": "public",
+      "situation": "story:neptune_wind",
+      "countries": [
+        "NE",
+        "EA",
+        "JU"
+      ],
+      "scene": "aurora",
+      "kurgu": "story",
+      "seed": 954313
     }
   ]
 }
