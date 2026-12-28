@@ -6960,6 +6960,21 @@
       "scene": "aurora",
       "kurgu": "story",
       "seed": 954313
+    },
+    {
+      "id": "MYG-_yAD71k",
+      "date": "2026-12-28 18:56",
+      "kind": "short",
+      "title": "Burn by Day, Freeze by Night: Mercury 🔥🧊 #space",
+      "privacy": "public",
+      "situation": "story:mercury_temp",
+      "countries": [
+        "ME",
+        "SU"
+      ],
+      "scene": "sunlit",
+      "kurgu": "story",
+      "seed": 597195
     }
   ]
 }
