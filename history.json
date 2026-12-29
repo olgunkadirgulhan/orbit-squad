@@ -6975,6 +6975,21 @@
       "scene": "sunlit",
       "kurgu": "story",
       "seed": 597195
+    },
+    {
+      "id": "9bgG6qGPePk",
+      "date": "2026-12-29 18:56",
+      "kind": "short",
+      "title": "Pluto Still Has Not Finished One Year 🥺 #space",
+      "privacy": "public",
+      "situation": "story:pluto_year",
+      "countries": [
+        "PL",
+        "SU"
+      ],
+      "scene": "space",
+      "kurgu": "story",
+      "seed": 362016
     }
   ]
 }
