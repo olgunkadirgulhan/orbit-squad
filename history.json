@@ -6990,6 +6990,21 @@
       "scene": "space",
       "kurgu": "story",
       "seed": 362016
+    },
+    {
+      "id": "dFlkvjic9-k",
+      "date": "2026-12-30 18:56",
+      "kind": "short",
+      "title": "Why Astronaut Footprints Are Still on the Moon 👣 #space",
+      "privacy": "public",
+      "situation": "story:moon_prints",
+      "countries": [
+        "MO",
+        "EA"
+      ],
+      "scene": "space",
+      "kurgu": "story",
+      "seed": 967712
     }
   ]
 }
