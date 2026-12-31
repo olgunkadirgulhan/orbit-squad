@@ -7005,6 +7005,24 @@
       "scene": "space",
       "kurgu": "story",
       "seed": 967712
+    },
+    {
+      "id": "ei9_xwgb0M4",
+      "date": "2026-12-31 18:56",
+      "kind": "short",
+      "title": "Planets Trying On Glasses: 5 Space Facts 🪐 #space",
+      "privacy": "public",
+      "situation": "planets_trying_on_glasse",
+      "countries": [
+        "MO",
+        "NE",
+        "UR",
+        "JU",
+        "EA"
+      ],
+      "scene": "aurora",
+      "kurgu": "five",
+      "seed": 284052
     }
   ]
 }
